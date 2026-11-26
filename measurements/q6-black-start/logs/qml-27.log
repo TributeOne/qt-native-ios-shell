@@ -1,0 +1,14 @@
+18:31:44  Acquired tunnel connection to device.
+18:31:44  Enabling developer disk image services.
+18:31:44  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10b5d48e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+qml: black-check: 0.5 chrome qml mode mask ok true black 0.33 top 0.05 middle 0.51 bottom 0.00 mean 27.8 firstFrame 187 ms file qml-27-0.5s.png
+qml: black-check: 1.5 chrome qml mode mask ok true black 0.33 top 0.05 middle 0.51 bottom 0.00 mean 27.8 firstFrame 187 ms file qml-27-1.5s.png
+qml: black-check: 3 chrome qml mode mask ok true black 0.33 top 0.05 middle 0.51 bottom 0.00 mean 27.8 firstFrame 187 ms file qml-27-3s.png
+The app terminated with the exit code 0.

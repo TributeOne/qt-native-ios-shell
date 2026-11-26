@@ -1,0 +1,276 @@
+20:11:14  Acquired tunnel connection to device.
+20:11:14  Enabling developer disk image services.
+20:11:14  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 1095e88d0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items nav-anim=driven
+2026-10-26 20:11:15.447 NativeShell[18078:3758208] a11y: log on, VoiceOver off
+NowPlaying: window created in 41.3 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 1095e88d0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=582ms
+NowPlaying: warm-up frame 36.9 ms after show
+qml: a11y-audit: home elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: home #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: home posts []
+qml: a11y-audit: check PASS home: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS home: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS home: frames not empty 
+qml: a11y-audit: home off screen 0 
+qml: a11y-audit: check FAIL home: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS home: no back button 
+qml: a11y-audit: check PASS home: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL home: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS home: Qt's element list is current 
+qml: a11y-audit: check FAIL home: each visible row one element (label, button, frame) 0/8 Song 1: ; Song 2: ; Song 3: 
+qml: a11y-audit: check FAIL home: rows top to bottom 
+qml: a11y-audit: check PASS home: only rows of the shown page 
+qml: a11y-audit: check FAIL home: pills are buttons 
+qml: a11y-audit: check FAIL home: fps pill is text 
+qml: a11y-audit: check FAIL home: player bar song is a button 
+qml: a11y-audit: check FAIL home: player bar 'Play' and 'Next' buttons 
+qml: a11y-audit: check FAIL home: tab bar items 
+qml: a11y-audit: check FAIL home: current tab selected 
+2026-10-26 20:11:17.897 NativeShell[18078:3758208] a11y: audit action {"action":"hit","element":{"w":430,"class":"QMacAccessibilityElement","py":466,"group":"qt","x":0,"px":215,"traits":[],"h":932,"label":"Native Shell","y":0,"value":"","owner":"Qt","hint":""},"label":"","view":{"class":"QUIMetalView","owner":"UIKit"}}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","group":"qt","h":932,"hint":"","label":"Native Shell","owner":"Qt","px":215,"py":466,"traits":[],"value":"","w":430,"x":0,"y":0},"label":"","view":{"class":"QUIMetalView","owner":"UIKit"}}
+qml: a11y-audit: check FAIL home: touch on a row finds the row, a tap goes to Qt {"action":"hit","element":{"class":"QMacAccessibilityElement","group":"qt","h":932,"hint":"","label":"Native Shell","owner":"Qt","px":215,"py":466,"traits":[],"value":"","w":430,"x":0,"y":0},"label":"","view":{"class":"QUIMetalView","owner":"UIKit"}}
+qml: a11y-audit: check FAIL home: touch on play finds play, a tap goes to UIKit no play element
+2026-10-26 20:11:19.199 NativeShell[18078:3758208] a11y: audit action {"label":"Song 1,","action":"scrollUp","found":false}
+qml: a11y-audit: action scrollUp "Song 1," qt {"action":"scrollUp","found":false,"label":"Song 1,"}
+qml: a11y-audit: scrolled elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: scrolled #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: scrolled posts []
+qml: a11y-audit: check FAIL scroll up: handled, list one page further dy 0.0
+qml: a11y-audit: check FAIL scroll up: page announced 
+qml: a11y-audit: check FAIL scroll up: focus on the first visible row 
+qml: a11y-audit: check FAIL scrolled: each visible row one element (label, button, frame) 0/8 Song 1: ; Song 2: ; Song 3: 
+qml: a11y-audit: check FAIL scrolled: rows top to bottom 
+qml: a11y-audit: check PASS scrolled: only rows of the shown page 
+2026-10-26 20:11:20.501 NativeShell[18078:3758208] a11y: audit action {"label":"Song 1,","action":"scrollUp","found":false}
+qml: a11y-audit: action scrollUp "Song 1," qt {"action":"scrollUp","found":false,"label":"Song 1,"}
+2026-10-26 20:11:21.802 NativeShell[18078:3758208] a11y: audit action {"label":"Song 1,","action":"scrollDown","found":false}
+qml: a11y-audit: action scrollDown "Song 1," qt {"action":"scrollDown","found":false,"label":"Song 1,"}
+qml: a11y-audit: scrolled back elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: scrolled back #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: scrolled back posts []
+qml: a11y-audit: check FAIL scroll down: handled, list one page back dy 0.0
+qml: a11y-audit: check FAIL scrolled back: each visible row one element (label, button, frame) 0/8 Song 1: ; Song 2: ; Song 3: 
+qml: a11y-audit: check FAIL scrolled back: rows top to bottom 
+qml: a11y-audit: check PASS scrolled back: only rows of the shown page 
+qml: a11y-audit: check FAIL focus below the bars scrolls the row into view  dy 0.0
+2026-10-26 20:11:25.699 NativeShell[18078:3758208] a11y: audit action {"found":false,"label":"Song 4,","action":"activate"}
+qml: a11y-audit: action activate "Song 4," qt {"action":"activate","found":false,"label":"Song 4,"}
+qml: a11y-audit: check FAIL activate 'Song 4,' handled by the element 
+qml: a11y-audit: fallback Song 4,
+SystemMedia: session active, other audio playing: false
+qml: a11y-audit: detail elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 2 player closed
+qml: a11y-audit: detail #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: detail posts []
+qml: a11y-audit: check PASS detail: page pushed 
+qml: a11y-audit: check PASS detail: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS detail: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS detail: frames not empty 
+qml: a11y-audit: detail off screen 0 
+qml: a11y-audit: check FAIL detail: title 'Song 4' in the navigation bar, header 
+qml: a11y-audit: check FAIL detail: back button 
+qml: a11y-audit: check PASS detail: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL detail: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS detail: Qt's element list is current 
+qml: a11y-audit: check FAIL detail: Qt heading 'Song 4' 
+qml: a11y-audit: check FAIL detail: artist and tracks 
+qml: a11y-audit: check PASS detail: page below not in the tree 
+qml: a11y-audit: check FAIL detail: screen change to the title []
+2026-10-26 20:11:27.003 NativeShell[18078:3758208] a11y: audit action {"action":"escape","label":"Track 1","found":false}
+qml: a11y-audit: action escape "Track 1" qt {"action":"escape","found":false,"label":"Track 1"}
+qml: a11y-audit: check FAIL escape on the page handled 
+qml: a11y-audit: fallback escape
+invalid accessible interface:  QAccessibleInterface(0x12c376fc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c377040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c376f80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c376f40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c376f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c376ec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c376e80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c3770c0 invalid)
+qml: a11y-audit: after escape elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: after escape #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: after escape posts []
+qml: a11y-audit: check PASS escape: back on the list 
+qml: a11y-audit: check PASS after escape: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS after escape: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS after escape: frames not empty 
+qml: a11y-audit: after escape off screen 0 
+qml: a11y-audit: check FAIL after escape: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS after escape: no back button 
+qml: a11y-audit: check PASS after escape: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL after escape: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS after escape: Qt's element list is current 
+qml: a11y-audit: check FAIL escape: screen change to the title []
+2026-10-26 20:11:28.321 NativeShell[18078:3758208] a11y: audit action {"label":"Song 5,","found":false,"action":"activate"}
+qml: a11y-audit: action activate "Song 5," qt {"action":"activate","found":false,"label":"Song 5,"}
+qml: a11y-audit: check FAIL activate 'Song 5,' handled by the element 
+qml: a11y-audit: fallback Song 5,
+SystemMedia: session active, other audio playing: false
+qml: a11y-audit: detail 2 elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 2 player closed
+qml: a11y-audit: detail 2 #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: detail 2 posts []
+qml: a11y-audit: check FAIL native back button found 
+qml: a11y-audit: check FAIL activate native back handled by the element 
+qml: a11y-audit: fallback native back tap
+invalid accessible interface:  QAccessibleInterface(0x12c28af80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c288ac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c2888c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c28afc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c28aec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c289e40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c28aa00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c28a040 invalid)
+qml: a11y-audit: after back elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: after back #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: after back posts []
+qml: a11y-audit: check PASS native back: back on the list 
+qml: a11y-audit: check PASS after back: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS after back: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS after back: frames not empty 
+qml: a11y-audit: after back off screen 0 
+qml: a11y-audit: check FAIL after back: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS after back: no back button 
+qml: a11y-audit: check PASS after back: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL after back: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS after back: Qt's element list is current 
+qml: a11y-audit: check FAIL native back: screen change to the title []
+2026-10-26 20:11:30.901 NativeShell[18078:3758208] a11y: audit action {"found":false,"action":"activate","label":"Radio"}
+qml: a11y-audit: action activate "Radio" tab {"action":"activate","found":false,"label":"Radio"}
+qml: a11y-audit: check FAIL activate 'Radio' handled by the element 
+qml: a11y-audit: fallback Radio
+qml: a11y-audit: radio elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 1 depth 1 player closed
+qml: a11y-audit: radio #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: radio posts []
+qml: a11y-audit: check PASS radio: tab selected 
+qml: a11y-audit: check PASS radio: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS radio: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS radio: frames not empty 
+qml: a11y-audit: radio off screen 0 
+qml: a11y-audit: check FAIL radio: title 'Radio' in the navigation bar, header 
+qml: a11y-audit: check PASS radio: no back button 
+qml: a11y-audit: check PASS radio: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL radio: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS radio: Qt's element list is current 
+qml: a11y-audit: check FAIL radio: each visible row one element (label, button, frame) 0/8 Song 1: ; Song 152: ; Song 303: 
+qml: a11y-audit: check FAIL radio: rows top to bottom 
+qml: a11y-audit: check PASS radio: only rows of the shown page 
+qml: a11y-audit: check FAIL radio: player bar song is a button 
+qml: a11y-audit: check FAIL radio: player bar 'Pause' and 'Next' buttons 
+qml: a11y-audit: check FAIL radio: tab bar items 
+qml: a11y-audit: check FAIL radio: current tab selected 
+2026-10-26 20:11:32.203 NativeShell[18078:3758208] a11y: audit action {"label":"Search","found":false,"action":"activate"}
+qml: a11y-audit: action activate "Search" tab {"action":"activate","found":false,"label":"Search"}
+qml: a11y-audit: check FAIL activate 'Search' handled by the element 
+qml: a11y-audit: fallback Search
+qml: a11y-audit: search elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 3 depth 1 player closed
+qml: a11y-audit: search #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: search posts []
+qml: a11y-audit: check PASS search: tab selected 
+qml: a11y-audit: check PASS search: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS search: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS search: frames not empty 
+qml: a11y-audit: search off screen 0 
+qml: a11y-audit: check FAIL search: title 'Search' in the navigation bar, header 
+qml: a11y-audit: check PASS search: no back button 
+qml: a11y-audit: check PASS search: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL search: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS search: Qt's element list is current 
+qml: a11y-audit: check FAIL search: Qt page text 
+2026-10-26 20:11:33.502 NativeShell[18078:3758208] a11y: audit action {"found":false,"action":"activate","label":"Home"}
+qml: a11y-audit: action activate "Home" tab {"action":"activate","found":false,"label":"Home"}
+qml: a11y-audit: check FAIL activate 'Home' handled by the element 
+qml: a11y-audit: fallback Home
+qml: a11y-audit: home again elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: home again #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: home again posts []
+qml: a11y-audit: check PASS home again: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS home again: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS home again: frames not empty 
+qml: a11y-audit: home again off screen 0 
+qml: a11y-audit: check FAIL home again: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS home again: no back button 
+qml: a11y-audit: check PASS home again: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL home again: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS home again: Qt's element list is current 
+qml: a11y-audit: check FAIL home again: each visible row one element (label, button, frame) 0/8 Song 1: ; Song 2: ; Song 3: 
+qml: a11y-audit: check FAIL home again: rows top to bottom 
+qml: a11y-audit: check PASS home again: only rows of the shown page 
+qml: a11y-audit: check FAIL player bar song element found 
+NowPlaying: state opening at +14.8 ms
+NowPlaying: first frame 21.2 ms after show (show at +13.6 ms)
+NowPlaying: state open at +614.8 ms
+qml: a11y-audit: player elements 1 nav 0 qt 0 player 0 tab 0 qtPlayer 1 card 0 other 0 tab 0 depth 1 player open
+qml: a11y-audit: player #0 Qt qtPlayer "Now Playing" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: player posts []
+qml: a11y-audit: check PASS player: open open
+qml: a11y-audit: check PASS player: only the card in the tree (main window, bars hidden) 
+qml: a11y-audit: check FAIL player: buttons Close, Previous, Pause, Next 
+qml: a11y-audit: check FAIL player: sliders Position, Volume 
+qml: a11y-audit: check FAIL player: title and artist 
+qml: a11y-audit: check PASS player: no glyphs or empty labels 
+qml: a11y-audit: check FAIL player: no element for the Qt window itself 
+qml: a11y-audit: check FAIL player: screen change on open []
+qml: a11y-audit: check PASS player: Qt's element list is current 
+2026-10-26 20:11:36.078 NativeShell[18078:3758208] a11y: audit action {"action":"activate","label":"Pause","found":false}
+qml: a11y-audit: action activate "Pause" qtPlayer {"action":"activate","found":false,"label":"Pause"}
+qml: a11y-audit: check FAIL activate 'Pause' handled by the element 
+qml: a11y-audit: fallback Pause
+qml: a11y-audit: check PASS player: play/pause toggled 
+2026-10-26 20:11:37.375 NativeShell[18078:3758208] a11y: audit action {"action":"activate","found":false,"label":"Play"}
+qml: a11y-audit: action activate "Play" qtPlayer {"action":"activate","found":false,"label":"Play"}
+2026-10-26 20:11:37.377 NativeShell[18078:3758208] a11y: audit action {"action":"escape","found":false,"label":"Next"}
+qml: a11y-audit: action escape "Next" qtPlayer {"action":"escape","found":false,"label":"Next"}
+qml: a11y-audit: check FAIL escape in the player handled 
+qml: a11y-audit: fallback close
+SystemMedia: session active, other audio playing: false
+NowPlaying: state closing at +13.9 ms
+NowPlaying: state closed at +595.9 ms
+qml: a11y-audit: player closed elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: player closed #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: player closed posts []
+qml: a11y-audit: check PASS escape: player closed closed
+qml: a11y-audit: check FAIL player closed: screen change to the player bar []
+qml: a11y-audit: check PASS player closed: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS player closed: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS player closed: frames not empty 
+qml: a11y-audit: player closed off screen 0 
+qml: a11y-audit: check FAIL player closed: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS player closed: no back button 
+qml: a11y-audit: check PASS player closed: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL player closed: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS player closed: Qt's element list is current 
+NowPlaying: state opening at +4.5 ms
+NowPlaying: first frame 16.6 ms after show (show at +3.2 ms)
+NowPlaying: state open at +599.5 ms
+qml: a11y-audit: check PASS player: open again open
+2026-10-26 20:11:39.977 NativeShell[18078:3758208] a11y: audit action {"found":false,"action":"activate","label":"Close"}
+qml: a11y-audit: action activate "Close" qtPlayer {"action":"activate","found":false,"label":"Close"}
+qml: a11y-audit: check FAIL activate 'Close' handled by the element 
+qml: a11y-audit: fallback Close
+NowPlaying: state closing at +9.1 ms
+NowPlaying: state closed at +587.9 ms
+qml: a11y-audit: check PASS close button: player closed closed
+qml: a11y-audit: end elements 1 nav 0 qt 1 player 0 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: end #0 Qt qt "Native Shell" value="" traits= frame=0.0,0.0,430.0,932.0
+qml: a11y-audit: end posts []
+qml: a11y-audit: check PASS end: Qt content in the tree 1 Qt elements
+qml: a11y-audit: check PASS end: order nav -> Qt -> player bar -> tab bar qt
+qml: a11y-audit: check PASS end: frames not empty 
+qml: a11y-audit: end off screen 0 
+qml: a11y-audit: check FAIL end: title 'Home' in the navigation bar, header 
+qml: a11y-audit: check PASS end: no back button 
+qml: a11y-audit: check PASS end: hidden QML bars not in the tree 
+qml: a11y-audit: check FAIL end: no element for the Qt window itself Native Shell 430x932
+qml: a11y-audit: check PASS end: Qt's element list is current 
+qml: a11y-audit: done 142 checks, 72 passed, 70 failed
+qml: a11y-audit: failed: home: title 'Home' in the navigation bar, header | home: no element for the Qt window itself | home: each visible row one element (label, button, frame) | home: rows top to bottom | home: pills are buttons | home: fps pill is text | home: player bar song is a button | home: player bar 'Play' and 'Next' buttons | home: tab bar items | home: current tab selected | home: touch on a row finds the row, a tap goes to Qt | home: touch on play finds play, a tap goes to UIKit | scroll up: handled, list one page further | scroll up: page announced | scroll up: focus on the first visible row | scrolled: each visible row one element (label, button, frame) | scrolled: rows top to bottom | scroll down: handled, list one page back | scrolled back: each visible row one element (label, button, frame) | scrolled back: rows top to bottom | focus below the bars scrolls the row into view | activate 'Song 4,' handled by the element | detail: title 'Song 4' in the navigation bar, header | detail: back button | detail: no element for the Qt window itself | detail: Qt heading 'Song 4' | detail: artist and tracks | detail: screen change to the title | escape on the page handled | after escape: title 'Home' in the navigation bar, header | after escape: no element for the Qt window itself | escape: screen change to the title | activate 'Song 5,' handled by the element | native back button found | activate native back handled by the element | after back: title 'Home' in the navigation bar, header | after back: no element for the Qt window itself | native back: screen change to the title | activate 'Radio' handled by the element | radio: title 'Radio' in the navigation bar, header | radio: no element for the Qt window itself | radio: each visible row one element (label, button, frame) | radio: rows top to bottom | radio: player bar song is a button | radio: player bar 'Pause' and 'Next' buttons | radio: tab bar items | radio: current tab selected | activate 'Search' handled by the element | search: title 'Search' in the navigation bar, header | search: no element for the Qt window itself | search: Qt page text | activate 'Home' handled by the element | home again: title 'Home' in the navigation bar, header | home again: no element for the Qt window itself | home again: each visible row one element (label, button, frame) | home again: rows top to bottom | player bar song element found | player: buttons Close, Previous, Pause, Next | player: sliders Position, Volume | player: title and artist | player: no element for the Qt window itself | player: screen change on open | activate 'Pause' handled by the element | escape in the player handled | player closed: screen change to the player bar | player closed: title 'Home' in the navigation bar, header | player closed: no element for the Qt window itself | activate 'Close' handled by the element | end: title 'Home' in the navigation bar, header | end: no element for the Qt window itself
+The app terminated with the exit code 0.

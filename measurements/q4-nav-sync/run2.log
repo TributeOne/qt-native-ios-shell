@@ -1,0 +1,282 @@
+18:24:12  Acquired tunnel connection to device.
+18:24:13  Enabling developer disk image services.
+18:24:13  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10c1d88d0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items
+chrome-trace: started
+frames: other n=54 dur=571.1ms fps=92.8 median=8.39ms p95=17.38ms max=30.85ms slow(>12ms)=14 chrome=native window=main link=8.34ms
+phases: other window=main sync=0.00/0.11/29.41 render=1.68/16.58/17.78 swap=0.05/0.19/0.26 begin=0.02/0.11/1.82 polish=0.07/15.79/16.87 mainLate=-0.87/1.86/3.66
+NowPlaying: window created in 42.7 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 10c1d88d0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=570ms
+NowPlaying: warm-up frame 41.1 ms after show
+chrome-trace: 1642.6 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=530.6ms fps=118.7 median=8.29ms p95=11.20ms max=15.73ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.08/17.08 render=8.06/8.64/10.91 swap=0.05/0.29/6.84 begin=0.02/0.06/0.19 polish=1.05/1.57/8.04 mainLate=-0.87/-0.69/0.56
+qml: nav-sync: check 1 ok tab 0 depth 2
+chrome-trace: 2993.5 ms back tab0 depth2
+frames: [route] pop n=63 dur=526.1ms fps=117.9 median=8.34ms p95=8.88ms max=19.97ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.13/0.24 render=8.06/8.44/14.54 swap=0.08/0.30/0.41 begin=0.02/0.09/0.14 polish=7.48/7.85/9.60 mainLate=1.37/2.99/6.62
+qml: nav-sync: check 2 ok tab 0 depth 1
+chrome-trace: 4193.6 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=518.3ms fps=121.5 median=8.31ms p95=8.69ms max=8.78ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.13/0.23 render=0.76/1.02/1.16 swap=0.06/0.28/0.34 begin=0.03/0.06/0.09 polish=0.09/0.16/0.20 mainLate=-0.89/-0.68/6.12
+qml: nav-sync: check 3 ok tab 0 depth 2
+chrome-trace: 5393.5 ms tap tab0 depth2
+frames: [route] pop n=64 dur=532.1ms fps=118.4 median=8.34ms p95=8.71ms max=14.01ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.25 render=8.03/8.26/9.33 swap=0.09/0.31/0.36 begin=0.02/0.07/0.09 polish=1.43/1.59/2.32 mainLate=-0.89/-0.80/0.34
+qml: nav-sync: check 4 ok tab 0 depth 1
+chrome-trace: 6593.4 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=518.5ms fps=121.5 median=8.33ms p95=8.67ms max=11.32ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.08/0.20 render=0.76/1.01/1.14 swap=0.06/0.22/0.89 begin=0.03/0.05/0.06 polish=0.09/0.15/3.01 mainLate=-0.90/-0.73/6.15
+qml: nav-sync: check 5 ok tab 0 depth 2
+chrome-trace: 7793.5 ms swipe tab0 depth2
+frames: [route] backswipe+settle n=73 dur=608.0ms fps=118.4 median=8.34ms p95=8.94ms max=14.10ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.05/0.15/0.18 render=0.97/8.33/9.20 swap=0.17/0.37/0.56 begin=0.03/0.05/0.09 polish=0.16/1.32/1.61 mainLate=-0.88/-0.70/0.03
+qml: nav-sync: check 6 ok tab 0 depth 1
+chrome-trace: 8992.5 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=529.5ms fps=117.1 median=8.32ms p95=8.97ms max=13.98ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.13/0.61 render=8.05/8.43/12.45 swap=0.05/0.17/0.31 begin=0.03/0.06/0.11 polish=1.14/1.44/1.52 mainLate=-0.89/-0.75/-0.68
+qml: nav-sync: check 7 ok tab 0 depth 2
+chrome-trace: 10194.4 ms cancel tab0 depth2
+frames: [route] backswipe+settle n=65 dur=541.7ms fps=118.2 median=8.30ms p95=9.02ms max=13.88ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.13/0.26 render=8.08/8.41/9.12 swap=0.06/0.20/3.41 begin=0.03/0.07/0.09 polish=1.18/1.49/5.01 mainLate=-0.90/-0.75/-0.63
+qml: nav-sync: check 8 ok tab 0 depth 2
+chrome-trace: 11393.8 ms back tab0 depth2
+frames: [route] pop n=63 dur=525.1ms fps=118.1 median=8.33ms p95=8.65ms max=14.24ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.14/0.20 render=8.05/8.34/9.85 swap=0.07/0.18/0.23 begin=0.02/0.08/0.11 polish=1.41/1.53/3.15 mainLate=-0.87/-0.79/-0.61
+qml: nav-sync: check 9 ok tab 0 depth 1
+chrome-trace: 12594.0 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 12761.5 ms swipe tab0 depth2
+frames: [route] push+backswipe+settle n=90 dur=749.1ms fps=118.8 median=8.33ms p95=8.94ms max=14.22ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push+backswipe+settle window=main sync=0.04/0.14/0.25 render=8.06/8.62/13.08 swap=0.05/0.18/0.19 begin=0.02/0.05/0.09 polish=1.13/1.48/6.38 mainLate=-0.90/-0.66/6.27
+qml: nav-sync: check 10 ok tab 0 depth 1
+chrome-trace: 13793.2 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 13978.2 ms tab1 tab0 depth2
+frames: [route] push n=51 dur=533.3ms fps=93.8 median=8.40ms p95=16.69ms max=18.22ms slow(>12ms)=15 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.12/0.39 render=5.59/16.53/17.96 swap=0.05/0.20/0.35 begin=0.02/0.05/0.06 polish=0.12/15.69/17.18 mainLate=-0.72/2.13/3.44
+qml: nav-sync: check 11 ok tab 1 depth 1
+chrome-trace: 14993.2 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=520.4ms fps=119.1 median=8.35ms p95=8.78ms max=10.93ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.09/0.21 render=0.77/0.99/1.22 swap=0.06/0.25/0.52 begin=0.03/0.04/0.05 polish=0.09/0.13/0.19 mainLate=-0.91/-0.72/0.08
+qml: nav-sync: check 12 ok tab 1 depth 2
+chrome-trace: 16195.0 ms tab0 tab1 depth2
+qml: nav-sync: check 13 ok tab 0 depth 2
+chrome-trace: 17393.3 ms back tab0 depth2
+frames: [route] pop n=63 dur=518.1ms fps=119.7 median=8.33ms p95=8.68ms max=9.21ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.07/0.33 render=0.89/1.15/1.19 swap=0.19/0.29/0.35 begin=0.04/0.05/0.08 polish=0.14/0.17/0.18 mainLate=-0.88/-0.78/0.45
+qml: nav-sync: check 14 ok tab 0 depth 1
+chrome-trace: 18593.1 ms tab1 tab0 depth1
+qml: nav-sync: check 15 ok tab 1 depth 2
+chrome-trace: 19793.2 ms tap tab1 depth2
+frames: [route] pop n=63 dur=519.4ms fps=119.4 median=8.33ms p95=9.06ms max=11.07ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.15/0.20 render=0.90/1.16/1.78 swap=0.19/0.27/0.46 begin=0.04/0.07/0.09 polish=0.14/0.18/1.63 mainLate=-0.87/-0.77/0.37
+qml: nav-sync: check 16 ok tab 1 depth 1
+chrome-trace: 20993.3 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=519.0ms fps=121.4 median=8.35ms p95=8.59ms max=9.18ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.10/0.16 render=0.76/0.98/1.14 swap=0.05/0.28/0.41 begin=0.03/0.05/0.07 polish=0.09/0.12/0.14 mainLate=-0.90/-0.77/5.93
+qml: nav-sync: check 17 ok tab 1 depth 2
+chrome-trace: 22193.3 ms swipe tab1 depth2
+chrome-trace: 22314.3 ms tab2 tab1 depth2
+frames: [route] backswipe+settle n=56 dur=466.1ms fps=118.0 median=8.34ms p95=9.75ms max=13.72ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.03/0.09/0.34 render=0.69/8.21/9.11 swap=0.05/0.28/0.36 begin=0.03/0.06/0.08 polish=0.08/1.21/1.31 mainLate=-0.79/-0.51/2.80
+qml: nav-sync: check 18 ok tab 2 depth 1
+chrome-trace: 23393.0 ms tab1 tab2 depth1
+qml: nav-sync: check 19 ok tab 1 depth 2
+chrome-trace: 24593.3 ms back tab1 depth2
+frames: [route] pop n=63 dur=520.1ms fps=119.2 median=8.34ms p95=8.51ms max=10.91ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.06/0.27 render=0.95/1.16/1.28 swap=0.18/0.32/0.38 begin=0.03/0.05/0.07 polish=0.14/0.17/0.86 mainLate=-0.87/-0.76/0.43
+qml: nav-sync: check 20 ok tab 1 depth 1
+chrome-trace: 25793.2 ms tab0 tab1 depth1
+qml: nav-sync: check 21 ok tab 0 depth 1
+chrome-trace: 26993.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=528.5ms fps=117.3 median=8.33ms p95=8.71ms max=17.33ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.15/0.33 render=8.13/8.53/12.17 swap=0.05/0.12/0.22 begin=0.03/0.06/0.07 polish=1.11/1.30/1.70 mainLate=-0.90/-0.70/0.08
+qml: nav-sync: check 22 ok tab 0 depth 2
+chrome-trace: 28193.1 ms back tab0 depth2
+frames: [route] pop n=63 dur=520.4ms fps=119.1 median=8.34ms p95=8.60ms max=11.81ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.10/0.22 render=0.92/1.13/1.86 swap=0.19/0.34/0.42 begin=0.03/0.05/0.06 polish=0.09/0.17/0.18 mainLate=-0.86/-0.77/0.38
+qml: nav-sync: check 23 ok tab 0 depth 1
+chrome-trace: 29392.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=526.3ms fps=117.8 median=8.34ms p95=8.84ms max=12.79ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.11/0.25 render=0.75/0.99/2.95 swap=0.06/0.20/0.49 begin=0.03/0.05/0.05 polish=0.09/0.15/4.32 mainLate=-0.91/-0.81/0.09
+qml: nav-sync: check 24 ok tab 0 depth 2
+chrome-trace: 30593.1 ms tap tab0 depth2
+frames: [route] pop n=64 dur=522.2ms fps=120.6 median=8.34ms p95=8.54ms max=9.47ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.08/0.20 render=1.02/1.18/2.16 swap=0.19/0.26/0.29 begin=0.03/0.05/0.05 polish=0.07/0.17/0.18 mainLate=-0.91/-0.76/0.34
+qml: nav-sync: check 25 ok tab 0 depth 1
+chrome-trace: 31794.0 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=519.0ms fps=121.4 median=8.31ms p95=8.63ms max=8.97ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.09/0.25 render=0.78/1.05/1.33 swap=0.05/0.29/0.72 begin=0.02/0.04/0.04 polish=0.08/0.12/0.15 mainLate=-0.91/-0.73/6.21
+qml: nav-sync: check 26 ok tab 0 depth 2
+chrome-trace: 32994.0 ms swipe tab0 depth2
+frames: [route] backswipe+settle n=73 dur=608.4ms fps=118.3 median=8.34ms p95=11.15ms max=13.74ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.06/0.15/0.19 render=1.00/8.34/9.13 swap=0.11/0.28/0.40 begin=0.03/0.07/0.11 polish=0.16/1.30/1.44 mainLate=-0.90/-0.69/0.04
+qml: nav-sync: check 27 ok tab 0 depth 1
+chrome-trace: 34192.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=518.1ms fps=121.6 median=8.32ms p95=8.96ms max=9.86ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.06/0.12/0.23 render=0.72/1.08/1.33 swap=0.06/0.24/0.69 begin=0.04/0.06/0.42 polish=0.09/0.19/1.54 mainLate=-0.89/-0.64/6.42
+qml: nav-sync: check 28 ok tab 0 depth 2
+chrome-trace: 35389.5 ms cancel tab0 depth2
+frames: [route] backswipe+settle n=67 dur=591.4ms fps=111.6 median=8.32ms p95=12.63ms max=16.65ms slow(>12ms)=7 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.05/0.16/0.33 render=8.05/11.89/13.28 swap=0.07/0.23/1.20 begin=0.03/0.08/0.14 polish=1.28/9.98/11.66 mainLate=-0.86/2.00/4.69
+qml: nav-sync: check 29 ok tab 0 depth 2
+chrome-trace: 36588.8 ms back tab0 depth2
+frames: [route] pop n=63 dur=526.7ms fps=117.7 median=8.33ms p95=9.13ms max=14.06ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.14/0.30 render=8.03/8.60/9.55 swap=0.10/0.20/0.52 begin=0.02/0.08/0.09 polish=1.43/2.04/3.32 mainLate=-0.87/-0.81/0.39
+qml: nav-sync: check 30 ok tab 0 depth 1
+chrome-trace: 37788.7 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 37949.4 ms swipe tab0 depth2
+frames: [route] push+backswipe+settle n=88 dur=766.8ms fps=113.5 median=8.35ms p95=12.72ms max=16.50ms slow(>12ms)=7 chrome=native window=main link=8.34ms
+phases: [route] push+backswipe+settle window=main sync=0.05/0.13/0.22 render=0.86/11.57/12.53 swap=0.10/0.24/0.75 begin=0.03/0.05/0.10 polish=0.11/7.61/10.34 mainLate=-0.88/0.07/3.88
+qml: nav-sync: check 31 ok tab 0 depth 1
+chrome-trace: 38990.6 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 39218.0 ms tab1 tab0 depth2
+frames: [route] push n=63 dur=529.5ms fps=117.1 median=8.31ms p95=8.94ms max=17.11ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.02/0.16/0.29 render=8.08/8.78/12.46 swap=0.05/0.16/0.19 begin=0.03/0.14/0.17 polish=1.01/1.31/3.49 mainLate=-0.75/-0.56/2.93
+qml: nav-sync: check 32 ok tab 1 depth 1
+chrome-trace: 40189.9 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=532.1ms fps=118.4 median=8.34ms p95=9.18ms max=13.72ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.11/0.17 render=8.06/8.62/12.70 swap=0.05/0.15/0.22 begin=0.03/0.06/0.16 polish=1.14/1.47/5.78 mainLate=-0.88/-0.74/0.08
+qml: nav-sync: check 33 ok tab 1 depth 2
+chrome-trace: 41389.7 ms tab0 tab1 depth2
+qml: nav-sync: check 34 ok tab 0 depth 2
+chrome-trace: 42589.8 ms back tab0 depth2
+frames: [route] pop n=63 dur=527.0ms fps=117.6 median=8.33ms p95=9.30ms max=14.23ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.16/0.29 render=8.03/8.58/9.39 swap=0.09/0.20/0.32 begin=0.02/0.07/0.10 polish=1.38/1.75/2.75 mainLate=-0.89/-0.73/0.40
+qml: nav-sync: check 35 ok tab 0 depth 1
+chrome-trace: 43789.7 ms tab1 tab0 depth1
+qml: nav-sync: check 36 ok tab 1 depth 2
+chrome-trace: 44989.8 ms tap tab1 depth2
+frames: [route] pop n=63 dur=519.6ms fps=119.3 median=8.33ms p95=8.74ms max=10.43ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.08/0.24 render=0.92/1.10/1.29 swap=0.16/0.24/0.63 begin=0.03/0.05/0.05 polish=0.08/0.17/0.18 mainLate=-0.87/-0.79/0.40
+qml: nav-sync: check 37 ok tab 1 depth 1
+chrome-trace: 46189.7 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=521.8ms fps=118.8 median=8.33ms p95=9.00ms max=12.53ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.10/0.21 render=0.78/1.08/3.75 swap=0.05/0.29/0.46 begin=0.04/0.05/0.05 polish=0.08/0.15/0.20 mainLate=-0.90/-0.75/0.08
+qml: nav-sync: check 38 ok tab 1 depth 2
+chrome-trace: 47388.6 ms swipe tab1 depth2
+chrome-trace: 47511.4 ms tab2 tab1 depth2
+frames: [route] backswipe+settle n=57 dur=474.3ms fps=118.1 median=8.31ms p95=8.96ms max=13.94ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.02/0.11/0.31 render=8.04/8.69/9.16 swap=0.06/0.16/0.29 begin=0.03/0.08/0.09 polish=1.07/1.45/1.51 mainLate=-0.78/-0.58/2.63
+qml: nav-sync: check 39 ok tab 2 depth 1
+chrome-trace: 48590.0 ms tab1 tab2 depth1
+qml: nav-sync: check 40 ok tab 1 depth 2
+chrome-trace: 49789.7 ms back tab1 depth2
+frames: [route] pop n=63 dur=521.1ms fps=119.0 median=8.34ms p95=8.51ms max=12.11ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.10/0.27 render=0.92/1.06/1.15 swap=0.18/0.27/0.38 begin=0.04/0.05/0.06 polish=0.14/0.17/0.44 mainLate=-0.88/-0.78/0.37
+qml: nav-sync: check 41 ok tab 1 depth 1
+chrome-trace: 50989.8 ms tab0 tab1 depth1
+qml: nav-sync: check 42 ok tab 0 depth 1
+chrome-trace: 52189.8 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=532.9ms fps=118.2 median=8.31ms p95=8.78ms max=17.07ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.13/0.19 render=8.08/8.57/12.72 swap=0.05/0.19/0.33 begin=0.03/0.08/0.16 polish=1.12/1.44/5.80 mainLate=-0.88/-0.73/1.18
+qml: nav-sync: check 43 ok tab 0 depth 2
+chrome-trace: 53388.5 ms back tab0 depth2
+frames: [route] pop n=63 dur=521.4ms fps=118.9 median=8.33ms p95=8.90ms max=12.44ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.10/0.26 render=0.93/1.15/3.28 swap=0.17/0.31/0.44 begin=0.03/0.05/0.05 polish=0.14/0.17/0.63 mainLate=-0.88/-0.80/0.34
+qml: nav-sync: check 44 ok tab 0 depth 1
+chrome-trace: 54588.4 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=533.0ms fps=118.2 median=8.34ms p95=9.11ms max=13.99ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.12/0.26 render=8.09/8.43/11.93 swap=0.05/0.15/0.76 begin=0.03/0.06/0.07 polish=1.11/1.42/1.87 mainLate=-0.88/-0.75/3.66
+qml: nav-sync: check 45 ok tab 0 depth 2
+chrome-trace: 55789.2 ms tap tab0 depth2
+frames: [route] pop n=63 dur=521.9ms fps=118.8 median=8.34ms p95=8.61ms max=12.94ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.10/0.21 render=0.92/1.12/1.28 swap=0.19/0.24/0.38 begin=0.03/0.07/0.07 polish=0.14/0.17/0.21 mainLate=-0.88/-0.79/0.33
+qml: nav-sync: check 46 ok tab 0 depth 1
+chrome-trace: 56989.6 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=521.4ms fps=118.9 median=8.33ms p95=8.91ms max=12.00ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.06/0.15/0.21 render=0.76/1.00/1.06 swap=0.06/0.27/0.64 begin=0.03/0.05/0.07 polish=0.09/0.12/1.13 mainLate=-0.90/-0.75/0.07
+qml: nav-sync: check 47 ok tab 0 depth 2
+chrome-trace: 58189.8 ms swipe tab0 depth2
+frames: [route] backswipe+settle n=73 dur=608.2ms fps=118.4 median=8.33ms p95=11.14ms max=14.08ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.06/0.14/0.19 render=1.03/8.34/9.24 swap=0.10/0.24/0.33 begin=0.03/0.06/0.54 polish=0.16/1.31/2.46 mainLate=-0.88/-0.72/0.03
+qml: nav-sync: check 48 ok tab 0 depth 1
+chrome-trace: 59389.5 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=534.8ms fps=117.8 median=8.34ms p95=8.80ms max=14.11ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.08/0.24 render=8.11/8.54/12.79 swap=0.05/0.11/0.17 begin=0.03/0.05/0.11 polish=1.12/1.40/1.49 mainLate=-0.88/-0.74/3.16
+qml: nav-sync: check 49 ok tab 0 depth 2
+chrome-trace: 60589.8 ms cancel tab0 depth2
+frames: [route] backswipe+settle n=65 dur=541.3ms fps=118.2 median=8.33ms p95=8.84ms max=13.89ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.11/0.17 render=8.07/8.58/10.17 swap=0.05/0.09/0.18 begin=0.03/0.05/0.10 polish=1.15/1.44/3.73 mainLate=-0.89/-0.69/-0.59
+qml: nav-sync: check 50 ok tab 0 depth 2
+chrome-trace: 61789.3 ms back tab0 depth2
+frames: [route] pop n=62 dur=525.0ms fps=116.2 median=8.34ms p95=10.21ms max=16.76ms slow(>12ms)=3 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.12/0.28 render=8.08/8.35/14.70 swap=0.05/0.17/0.25 begin=0.01/0.03/0.08 polish=7.38/7.61/9.96 mainLate=1.44/2.26/3.42
+qml: nav-sync: check 51 ok tab 0 depth 1
+chrome-trace: 62989.4 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 63172.6 ms swipe tab0 depth2
+frames: [route] push+backswipe+settle n=89 dur=741.7ms fps=118.6 median=8.33ms p95=9.23ms max=14.85ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push+backswipe+settle window=main sync=0.05/0.09/0.30 render=0.92/8.24/9.09 swap=0.12/0.27/0.81 begin=0.03/0.05/0.08 polish=0.10/1.18/2.70 mainLate=-0.88/-0.70/5.78
+qml: nav-sync: check 52 ok tab 0 depth 1
+chrome-trace: 64190.0 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 64415.3 ms tab1 tab0 depth2
+frames: [route] push n=64 dur=530.6ms fps=118.7 median=8.34ms p95=8.90ms max=14.09ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.02/0.15/0.35 render=8.13/8.67/8.95 swap=0.05/0.18/0.33 begin=0.03/0.05/0.12 polish=0.97/1.37/2.78 mainLate=-0.79/-0.62/3.54
+qml: nav-sync: check 53 ok tab 1 depth 1
+chrome-trace: 65389.7 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=64 dur=528.3ms fps=119.2 median=8.33ms p95=9.43ms max=13.80ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.06/0.19/0.27 render=8.07/8.71/9.10 swap=0.05/0.17/0.43 begin=0.02/0.03/0.06 polish=1.05/1.71/3.67 mainLate=-0.86/-0.70/4.84
+qml: nav-sync: check 54 ok tab 1 depth 2
+chrome-trace: 66589.6 ms tab0 tab1 depth2
+qml: nav-sync: check 55 ok tab 0 depth 2
+chrome-trace: 67789.7 ms back tab0 depth2
+frames: [route] pop n=64 dur=524.8ms fps=120.0 median=8.34ms p95=8.59ms max=9.12ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.07/0.22 render=0.93/1.11/1.14 swap=0.18/0.33/0.37 begin=0.04/0.05/0.07 polish=0.14/0.17/0.18 mainLate=-0.87/-0.80/0.45
+qml: nav-sync: check 56 ok tab 0 depth 1
+chrome-trace: 68989.9 ms tab1 tab0 depth1
+qml: nav-sync: check 57 ok tab 1 depth 2
+chrome-trace: 70190.4 ms tap tab1 depth2
+frames: [route] pop n=64 dur=524.5ms fps=120.1 median=8.33ms p95=8.82ms max=12.13ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.09/0.22 render=0.90/1.17/3.94 swap=0.19/0.37/0.91 begin=0.03/0.05/0.09 polish=0.13/0.17/0.17 mainLate=-0.88/-0.77/-0.60
+qml: nav-sync: check 58 ok tab 1 depth 1
+chrome-trace: 71389.6 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+frames: [route] push n=63 dur=521.4ms fps=118.9 median=8.33ms p95=8.73ms max=12.57ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.06/0.14/0.25 render=0.76/0.99/1.28 swap=0.04/0.19/0.22 begin=0.02/0.04/0.04 polish=0.07/0.10/0.11 mainLate=-0.91/-0.75/0.13
+qml: nav-sync: check 59 ok tab 1 depth 2
+chrome-trace: 72588.7 ms swipe tab1 depth2
+chrome-trace: 72709.4 ms tab2 tab1 depth2
+frames: [route] backswipe+settle n=56 dur=466.5ms fps=117.9 median=8.29ms p95=9.72ms max=13.93ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.02/0.10/0.34 render=8.09/8.89/9.43 swap=0.04/0.18/0.25 begin=0.01/0.03/0.06 polish=0.89/1.49/2.73 mainLate=-0.80/-0.68/-0.35
+qml: nav-sync: check 60 ok tab 2 depth 1
+chrome-trace: 73789.6 ms tab1 tab2 depth1
+qml: nav-sync: check 61 ok tab 1 depth 2
+chrome-trace: 74989.6 ms back tab1 depth2
+frames: [route] pop n=63 dur=518.2ms fps=119.6 median=8.34ms p95=8.58ms max=9.18ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.06/0.07/0.24 render=0.90/1.13/1.30 swap=0.16/0.22/0.37 begin=0.03/0.05/0.08 polish=0.12/0.17/0.17 mainLate=-0.87/-0.77/0.42
+qml: nav-sync: check 62 ok tab 1 depth 1
+chrome-trace: 76189.2 ms tab0 tab1 depth1
+qml: nav-sync: check 63 ok tab 0 depth 1
+qml: nav-sync: done 3 x 21 steps, 63 checks, 0 mismatches
+chrome-trace: saved nav-sync-*.csv: 3357 Qt frames (3331 presented), 58808 native rows, 22 animations, 72 events
+The app terminated with the exit code 0.

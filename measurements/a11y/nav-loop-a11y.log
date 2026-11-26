@@ -1,0 +1,346 @@
+20:23:01  Acquired tunnel connection to device.
+20:23:01  Enabling developer disk image services.
+20:23:01  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 1099a8950 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+SystemMedia: now playing: Song 1 / Artist 1, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+NativeChrome: native-nav=items nav-anim=driven
+2026-10-26 20:23:02.417 NativeShell[18100:3769123] a11y: log on, VoiceOver off
+invalid accessible interface:  QAccessibleInterface(0x1225906c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x1226c0200 invalid)
+invalid accessible interface:  QAccessibleInterface(0x1226c0400 invalid)
+frames: other n=43 dur=541.7ms fps=77.5 median=9.14ms p95=17.02ms max=39.42ms slow(>12ms)=20 chrome=native window=main link=8.34ms
+phases: other window=main sync=0.00/0.11/36.69 render=8.36/16.65/20.69 swap=0.04/0.13/0.17 begin=0.02/0.08/1.70 polish=8.25/16.62/16.69 mainLate=0.61/4.57/32.78
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+NowPlaying: window created in 42.2 ms
+invalid accessible interface:  QAccessibleInterface(0x12c426a00 invalid)
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 1099a8950 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=571ms
+NowPlaying: warm-up frame 37.0 ms after show
+qml: nav-loop: push 1 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=23.6ms call->moved=42.3ms moved->swapped=8.6ms total=74.4ms
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:04.947 NativeShell[18100:3769123] a11y: post screenChanged -> Song 4
+frames: [route] push n=62 dur=518.3ms fps=117.7 median=8.33ms p95=9.08ms max=17.60ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.06/14.07 render=0.69/1.25/2.55 swap=0.04/0.23/1.49 begin=0.03/0.06/0.16 polish=0.07/0.16/1.86 mainLate=-0.90/-0.75/2.05
+qml: nav-loop: pop 1 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=16.3ms moved->swapped=22.3ms total=38.6ms
+2026-10-26 20:23:06.141 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x122530a00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530940 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530e80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530b80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122531600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122531000 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122531380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530dc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122531040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x109b76680 invalid)
+invalid accessible interface:  QAccessibleInterface(0x1205c8e80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530900 invalid)
+invalid accessible interface:  QAccessibleInterface(0x1225307c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x109b52dc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c426180 invalid)
+frames: [route] pop n=62 dur=530.7ms fps=115.0 median=8.33ms p95=12.32ms max=16.61ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.16/0.22 render=8.06/8.35/16.23 swap=0.05/0.24/0.36 begin=0.02/0.10/0.13 polish=1.10/4.37/13.02 mainLate=-0.89/1.26/4.76
+qml: nav-loop: push 2 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.6ms call->moved=28.2ms moved->swapped=8.3ms total=42.2ms
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:07.356 NativeShell[18100:3769123] a11y: post screenChanged -> Song 5
+frames: [route] push n=63 dur=523.4ms fps=118.4 median=8.33ms p95=8.93ms max=15.77ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.16/0.52 render=0.72/0.96/1.61 swap=0.05/0.33/0.38 begin=0.03/0.08/0.11 polish=0.08/0.16/2.02 mainLate=-0.89/-0.70/5.70
+qml: nav-loop: pop 2 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=17.1ms moved->swapped=17.5ms total=34.6ms
+2026-10-26 20:23:08.541 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12c6cad00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cacc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cad40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cae80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cad80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cae00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6caac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cab40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6caec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6caf40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6c8c00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb240 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6ca080 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb7c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6ca740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6c8e00 invalid)
+frames: [route] pop n=64 dur=531.9ms fps=118.4 median=8.33ms p95=8.75ms max=14.30ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.28 render=8.09/8.38/9.11 swap=0.04/0.18/0.62 begin=0.02/0.09/0.13 polish=1.09/1.44/1.74 mainLate=-0.90/-0.77/4.31
+qml: nav-loop: push 3 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 6 / Artist 6, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.7ms call->moved=25.6ms moved->swapped=20.4ms total=51.6ms
+SystemMedia: now playing: Song 6 / Artist 6, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:09.757 NativeShell[18100:3769123] a11y: post screenChanged -> Song 6
+frames: [route] push n=62 dur=526.6ms fps=115.8 median=8.34ms p95=10.17ms max=20.15ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.13/1.04 render=8.14/8.47/12.24 swap=0.04/0.10/0.20 begin=0.02/0.04/0.10 polish=5.52/7.21/9.38 mainLate=2.86/4.32/6.24
+qml: nav-loop: pop 3 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=9.4ms moved->swapped=14.4ms total=23.8ms
+2026-10-26 20:23:10.941 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12c6cacc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cad40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6caec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb180 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6caa80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb200 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb340 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6c9f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530940 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x122530800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb500 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500040 invalid)
+frames: [route] pop n=62 dur=532.1ms fps=114.6 median=8.33ms p95=12.09ms max=16.05ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.13/0.23 render=8.05/9.63/14.69 swap=0.04/0.21/0.39 begin=0.02/0.09/0.12 polish=1.08/5.88/11.81 mainLate=-0.87/2.18/5.47
+qml: nav-loop: push 4 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 7 / Artist 7, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.3ms call->moved=28.7ms moved->swapped=2.3ms total=36.4ms
+SystemMedia: now playing: Song 7 / Artist 7, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:12.149 NativeShell[18100:3769123] a11y: post screenChanged -> Song 7
+frames: [route] push n=63 dur=517.2ms fps=119.9 median=8.33ms p95=9.71ms max=15.97ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.10/0.60 render=0.72/0.99/2.51 swap=0.05/0.36/0.51 begin=0.03/0.06/0.14 polish=0.09/1.24/7.20 mainLate=-0.89/-0.49/5.14
+qml: nav-loop: pop 4 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=9.8ms moved->swapped=14.5ms total=24.4ms
+2026-10-26 20:23:13.334 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12e501080 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501100 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5010c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5011c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501440 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5014c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5017c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501d40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501e00 invalid)
+frames: [route] pop n=61 dur=524.2ms fps=114.5 median=8.33ms p95=12.06ms max=16.59ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.22 render=8.10/8.40/16.30 swap=0.04/0.23/0.67 begin=0.02/0.06/0.09 polish=1.06/5.23/12.95 mainLate=-0.88/0.62/4.67
+qml: nav-loop: push 5 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 8 / Artist 8, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.3ms call->moved=25.5ms moved->swapped=3.7ms total=34.5ms
+SystemMedia: now playing: Song 8 / Artist 8, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:14.549 NativeShell[18100:3769123] a11y: post screenChanged -> Song 8
+frames: [route] push n=63 dur=516.5ms fps=120.0 median=8.32ms p95=9.36ms max=13.13ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.11/0.80 render=0.73/1.81/4.14 swap=0.04/0.33/0.41 begin=0.03/0.05/0.10 polish=0.08/0.13/0.23 mainLate=-0.89/-0.79/4.79
+qml: nav-loop: pop 5 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=10.3ms moved->swapped=14.7ms total=24.9ms
+2026-10-26 20:23:15.735 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12e501300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501080 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500080 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501280 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5014c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5016c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501f80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5022c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502280 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502440 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502540 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502400 invalid)
+frames: [route] pop n=61 dur=524.6ms fps=114.4 median=8.35ms p95=12.08ms max=16.56ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.25 render=8.03/8.31/16.26 swap=0.04/0.18/0.54 begin=0.02/0.09/0.10 polish=1.20/4.78/12.72 mainLate=-0.87/0.81/4.60
+qml: nav-loop: push 6 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 9 / Artist 9, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.7ms call->moved=27.4ms moved->swapped=3.4ms total=36.4ms
+SystemMedia: now playing: Song 9 / Artist 9, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:16.950 NativeShell[18100:3769123] a11y: post screenChanged -> Song 9
+frames: [route] push n=63 dur=517.2ms fps=119.9 median=8.31ms p95=9.04ms max=14.14ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.10/0.57 render=0.71/1.08/1.55 swap=0.05/0.34/0.40 begin=0.03/0.05/0.05 polish=0.08/0.15/2.12 mainLate=-0.89/-0.74/4.66
+qml: nav-loop: pop 6 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=10.8ms moved->swapped=14.6ms total=25.5ms
+2026-10-26 20:23:18.135 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12e501980 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500e00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500240 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500f80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e503240 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e503f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500580 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502580 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e503c40 invalid)
+frames: [route] pop n=61 dur=524.5ms fps=114.4 median=8.33ms p95=12.04ms max=16.55ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.24 render=8.04/8.48/16.03 swap=0.05/0.36/0.39 begin=0.02/0.09/0.24 polish=1.18/5.18/12.57 mainLate=-0.87/1.15/4.76
+qml: nav-loop: push 7 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 10 / Artist 10, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.5ms call->moved=26.2ms moved->swapped=9.7ms total=41.4ms
+SystemMedia: now playing: Song 10 / Artist 10, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:19.350 NativeShell[18100:3769123] a11y: post screenChanged -> Song 10
+frames: [route] push n=63 dur=518.1ms fps=119.7 median=8.32ms p95=9.29ms max=13.30ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.11/0.57 render=0.71/1.34/5.51 swap=0.04/0.38/1.61 begin=0.03/0.05/0.86 polish=0.09/0.15/4.59 mainLate=-0.89/-0.81/2.99
+qml: nav-loop: pop 7 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=11.3ms moved->swapped=14.6ms total=25.9ms
+2026-10-26 20:23:20.536 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12e501980 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502000 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500880 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5008c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501a00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e5019c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981ee80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981f680 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981f800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981f8c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981e140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981fa00 invalid)
+frames: [route] pop n=61 dur=524.7ms fps=114.4 median=8.34ms p95=12.09ms max=16.24ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.15/0.28 render=8.05/8.80/16.05 swap=0.05/0.21/0.42 begin=0.02/0.10/0.12 polish=1.18/4.79/12.56 mainLate=-0.88/1.00/4.52
+qml: nav-loop: push 8 depth 1 native 0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: now playing: Song 11 / Artist 11, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.6ms call->moved=27.9ms moved->swapped=8.1ms total=41.6ms
+SystemMedia: now playing: Song 11 / Artist 11, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+2026-10-26 20:23:21.767 NativeShell[18100:3769123] a11y: post screenChanged -> Song 11
+frames: [route] push n=63 dur=531.9ms fps=116.6 median=8.33ms p95=8.85ms max=16.64ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.12/0.80 render=0.72/0.99/1.93 swap=0.04/0.34/0.92 begin=0.03/0.04/0.05 polish=0.09/0.13/0.86 mainLate=-0.89/-0.78/5.93
+qml: nav-loop: pop 8 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=11.9ms moved->swapped=14.4ms total=26.4ms
+2026-10-26 20:23:22.936 NativeShell[18100:3769123] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x109b52d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10981f8c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500e00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500240 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501080 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501900 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500dc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e500f80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e502800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e503bc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12e501380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cacc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6cb640 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c6ca700 invalid)
+frames: [route] pop n=61 dur=524.3ms fps=114.4 median=8.32ms p95=13.92ms max=17.06ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.12/0.55 render=8.07/8.48/16.73 swap=0.05/0.18/0.74 begin=0.02/0.08/0.10 polish=5.07/5.93/11.47 mainLate=3.23/4.44/5.33
+qml: nav-loop: done 8 x back depth 1  
+App terminated due to signal 2.

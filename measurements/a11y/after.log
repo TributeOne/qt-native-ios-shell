@@ -1,0 +1,194 @@
+20:24:56  Acquired tunnel connection to device.
+20:24:56  Enabling developer disk image services.
+20:24:56  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 1081b8960 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items nav-anim=driven
+2026-10-26 20:24:56.932 NativeShell[18102:3770573] a11y: log on, VoiceOver off
+invalid accessible interface:  QAccessibleInterface(0x11ed2ed40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120882c00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120883a40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ed2cdc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120883f40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120883b40 invalid)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+NowPlaying: window created in 41.2 ms
+invalid accessible interface:  QAccessibleInterface(0x12a88d180 invalid)
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 1081b8960 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=660ms
+NowPlaying: warm-up frame 37.2 ms after show
+qml: a11y-audit: info {"uikitDefaults":false,"voiceOver":false}
+qml: a11y-audit: home elements 23 nav 1 qt 19 player 3 tab 0 other 0
+qml: a11y-audit: home #0 UIKit nav "Home" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: home #1 Qt qt "Song 1, Artist 1, Album 1" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: home #2 Qt qt "Song 2, Artist 2, Album 2" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: home #3 Qt qt "Song 3, Artist 3, Album 3" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: home #4 Qt qt "Song 4, Artist 4, Album 4" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: home #5 Qt qt "Song 5, Artist 5, Album 5" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: home #6 Qt qt "Song 6, Artist 6, Album 6" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: home #7 Qt qt "Song 7, Artist 7, Album 7" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: home #8 Qt qt "Song 8, Artist 8, Album 8" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: home #9 Qt qt "Song 9, Artist 9, Album 9" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: home #10 Qt qt "Song 10, Artist 10, Album 10" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: home #11 Qt qt "Song 11, Artist 11, Album 11" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: home #12 Qt qt "Song 12, Artist 12, Album 12" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: home #13 Qt qt "Song 13, Artist 13, Album 13" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: home #14 Qt qt "Song 14, Artist 14, Album 14" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: home #15 Qt qt "Song 15, Artist 15, Album 15" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: home #16 Qt qt "Blur: Off" traits=button frame=60.0,745.0,87.0,36.0
+qml: a11y-audit: home #17 Qt qt "Scroll" traits=button frame=155.0,745.0,65.0,36.0
+qml: a11y-audit: home #18 Qt qt "Native" traits=button frame=229.0,745.0,62.0,36.0
+qml: a11y-audit: home #19 Qt qt "80 fps" traits=staticText frame=299.0,745.0,71.0,36.0
+qml: a11y-audit: home #20 UIKit player "Song 1, Artist 1" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: home #21 UIKit player "Play" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: home #22 UIKit player "Next" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: check PASS home: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS home: native bars in the tree 
+qml: a11y-audit: check PASS home: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS home: no element for the Qt window itself 
+qml: a11y-audit: check PASS home: title 'Home' is a header 
+qml: a11y-audit: check PASS home: player bar song, Play, Next buttons 
+qml: a11y-audit: check SKIP home: back button (UIKit's elements need VoiceOver)
+qml: a11y-audit: check SKIP home: tab bar items (UIKit's elements need VoiceOver)
+qml: a11y-audit: check PASS home: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS home: rows are labelled buttons 15 rows, first "Song 1, Artist 1, Album 1"
+qml: a11y-audit: check PASS home: other tabs' rows not in the tree 
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+SystemMedia: session active, other audio playing: false
+2026-10-26 20:24:59.972 NativeShell[18102:3770573] a11y: post screenChanged -> Song 4
+qml: a11y-audit: detail elements 24 nav 1 qt 20 player 3 tab 0 other 0
+qml: a11y-audit: detail #0 UIKit nav "Song 4" traits=header frame=186.8,70.8,56.3,20.3
+qml: a11y-audit: detail #1 Qt qt "Song 4" traits=header frame=175.0,483.0,79.0,29.0
+qml: a11y-audit: detail #2 Qt qt "Artist 4" traits=staticText frame=187.0,518.0,56.0,22.0
+qml: a11y-audit: detail #3 Qt qt "Track 1" traits=staticText frame=0.0,560.0,430.0,52.0
+qml: a11y-audit: detail #4 Qt qt "Track 2" traits=staticText frame=0.0,612.0,430.0,52.0
+qml: a11y-audit: detail #5 Qt qt "Track 3" traits=staticText frame=0.0,664.0,430.0,52.0
+qml: a11y-audit: detail #6 Qt qt "Track 4" traits=staticText frame=0.0,716.0,430.0,52.0
+qml: a11y-audit: detail #7 Qt qt "Track 5" traits=staticText frame=0.0,768.0,430.0,52.0
+qml: a11y-audit: detail #8 Qt qt "Track 6" traits=staticText frame=0.0,820.0,430.0,52.0
+qml: a11y-audit: detail #9 Qt qt "Track 7" traits=staticText frame=0.0,872.0,430.0,52.0
+qml: a11y-audit: detail #10 Qt qt "Track 8" traits=staticText frame=0.0,924.0,430.0,52.0
+qml: a11y-audit: detail #11 Qt qt "Track 9" traits=staticText frame=0.0,976.0,430.0,52.0
+qml: a11y-audit: detail #12 Qt qt "Track 10" traits=staticText frame=0.0,1028.0,430.0,52.0
+qml: a11y-audit: detail #13 Qt qt "Track 11" traits=staticText frame=0.0,1080.0,430.0,52.0
+qml: a11y-audit: detail #14 Qt qt "Track 12" traits=staticText frame=0.0,1132.0,430.0,52.0
+qml: a11y-audit: detail #15 Qt qt "Track 13" traits=staticText frame=0.0,1184.0,430.0,52.0
+qml: a11y-audit: detail #16 Qt qt "Track 14" traits=staticText frame=0.0,1236.0,430.0,52.0
+qml: a11y-audit: detail #17 Qt qt "Blur: Off" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: detail #18 Qt qt "Scroll" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: detail #19 Qt qt "Native" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: detail #20 Qt qt "113 fps" traits=staticText frame=297.0,745.0,75.0,36.0
+qml: a11y-audit: detail #21 UIKit player "Song 4, Artist 4" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: detail #22 UIKit player "Pause" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: detail #23 UIKit player "Next" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: check PASS detail: Qt content in the tree 20 Qt elements
+qml: a11y-audit: check PASS detail: native bars in the tree 
+qml: a11y-audit: check PASS detail: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS detail: no element for the Qt window itself 
+qml: a11y-audit: check PASS detail: title 'Song 4' is a header 
+qml: a11y-audit: check PASS detail: player bar song, Pause, Next buttons 
+qml: a11y-audit: check SKIP detail: back button (UIKit's elements need VoiceOver)
+qml: a11y-audit: check SKIP detail: tab bar items (UIKit's elements need VoiceOver)
+qml: a11y-audit: check PASS detail: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS detail: Qt heading, tracks 
+qml: a11y-audit: check PASS detail: page below not in the tree 
+qml: a11y-audit: done 18 checks, 18 passed, 0 failed, 4 skipped (uikitDefaults false voiceOver false)
+Could not create a11y element for QAccessibleInterface(0x10c977aa0 name="" role=Window childc=73 obj=Main_QMLTYPE_0(0x108110d00)"invisible") with window Main_QMLTYPE_0(0x108110d00) and platform window QPlatformSurface(0x0)
+invalid accessible interface:  QAccessibleInterface(0x11ed2fd80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10ca9b0c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec1adc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd8280 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd8680 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd8940 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd8d40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd8e40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd9100 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd9700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd9a00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edd9c40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edda100 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120881380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120882b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadb140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadbac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadb480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadb680 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadbc00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadb3c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadb2c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadbe80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12a88c200 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12a88c480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x120883ec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12a966040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12a965fc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12a967800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadadc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12aadad00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edda480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edda700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eddaa40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eddad00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eddb340 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eddb6c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee74480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee74a40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee74c40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee75800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee75d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee76140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11edda6c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec1bb80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10837bd40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee76740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee76340 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee76c40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee77680 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee772c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee779c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee77a40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee77b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee77ec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ee77d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eddbec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eeec0c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11eeec3c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ed2d740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ed2d7c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec1bc80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ee8c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef000 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef0c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef200 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef2c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef340 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef3c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec18dc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec19b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x11ec19600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x10c9ef640 invalid)
+The app terminated with the exit code 0.

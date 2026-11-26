@@ -1,0 +1,19 @@
+18:28:09  Acquired tunnel connection to device.
+18:28:10  Enabling developer disk image services.
+18:28:10  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 1099d4910 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items
+qml: black-check: 0.5 chrome native mode mask ok true black 0.33 top 0.05 middle 0.50 bottom 0.00 mean 29.0 firstFrame 155 ms file native-4-0.5s.png
+NowPlaying: window created in 30.8 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 1099d4910 preferredFrameRateRange min=80 max=120 preferred=120 paused=1 period=8.34ms age=415ms
+NowPlaying: warm-up frame 28.0 ms after show
+qml: black-check: 1.5 chrome native mode mask ok true black 0.33 top 0.05 middle 0.50 bottom 0.00 mean 28.9 firstFrame 155 ms file native-4-1.5s.png
+qml: black-check: 3 chrome native mode mask ok true black 0.33 top 0.05 middle 0.50 bottom 0.00 mean 28.9 firstFrame 155 ms file native-4-3s.png
+The app terminated with the exit code 0.

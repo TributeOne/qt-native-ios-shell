@@ -1,0 +1,26 @@
+19:34:00  Acquired tunnel connection to device.
+19:34:00  Enabling developer disk image services.
+19:34:00  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+NativeChrome: native-nav=items nav-anim=driven
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 15e5bc8e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+SystemMedia: now playing: Song 1 / Artist 1, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: other n=44 dur=536.2ms fps=80.2 median=9.23ms p95=17.81ms max=28.55ms slow(>12ms)=19 chrome=native window=main link=8.34ms
+phases: other window=main sync=0.00/0.15/33.35 render=8.14/16.78/20.42 swap=0.04/0.17/0.47 begin=0.02/0.09/1.23 polish=7.70/16.86/17.64 mainLate=0.02/3.53/4.69
+NowPlaying: window created in 39.9 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 15e5bc8e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=553ms
+NowPlaying: warm-up frame 37.4 ms after show
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+App terminated due to signal 2.

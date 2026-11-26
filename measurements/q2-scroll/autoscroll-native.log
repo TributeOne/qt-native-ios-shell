@@ -1,0 +1,32 @@
+18:25:36  Acquired tunnel connection to device.
+18:25:36  Enabling developer disk image services.
+18:25:36  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 107dd08e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items
+chrome-trace: started
+NowPlaying: window created in 42.6 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 107dd08e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=94ms
+NowPlaying: warm-up frame 41.3 ms after show
+frames: autoscroll n=123 dur=1153.8ms fps=105.7 median=8.33ms p95=16.69ms max=31.32ms slow(>12ms)=15 chrome=native window=main link=8.34ms
+phases: autoscroll window=main sync=0.13/0.26/24.25 render=7.90/16.35/16.47 swap=0.05/0.14/0.37 begin=0.02/0.10/0.33 polish=7.01/15.43/15.86 mainLate=1.08/2.13/3.11
+frames: autoscroll n=233 dur=1997.9ms fps=116.1 median=8.34ms p95=9.11ms max=47.22ms slow(>12ms)=4 chrome=native window=main part=1 link=8.34ms
+phases: autoscroll window=main sync=0.15/0.24/1.36 render=0.92/1.45/3.99 swap=0.07/0.23/0.37 begin=0.02/0.05/0.09 polish=0.10/0.18/1.10 mainLate=-0.89/-0.73/0.04
+frames: autoscroll n=240 dur=1992.2ms fps=120.0 median=8.33ms p95=8.72ms max=12.70ms slow(>12ms)=1 chrome=native window=main part=2 link=8.34ms
+phases: autoscroll window=main sync=0.16/0.22/3.12 render=1.07/1.35/2.55 swap=0.10/0.23/0.45 begin=0.03/0.04/0.10 polish=0.11/0.18/0.20 mainLate=-0.90/-0.83/-0.75
+frames: autoscroll n=240 dur=1992.3ms fps=120.0 median=8.34ms p95=8.68ms max=10.25ms slow(>12ms)=0 chrome=native window=main part=3 link=8.34ms
+phases: autoscroll window=main sync=0.15/0.22/0.28 render=1.06/1.28/1.92 swap=0.10/0.22/0.30 begin=0.03/0.05/0.09 polish=0.13/0.19/2.17 mainLate=-0.89/-0.80/-0.73
+frames: autoscroll n=240 dur=1992.0ms fps=120.0 median=8.34ms p95=8.67ms max=10.05ms slow(>12ms)=0 chrome=native window=main part=4 link=8.34ms
+phases: autoscroll window=main sync=0.15/0.22/0.31 render=1.00/1.31/2.77 swap=0.10/0.21/0.44 begin=0.03/0.04/0.06 polish=0.16/0.18/0.21 mainLate=-0.90/-0.82/-0.71
+frames: autoscroll n=240 dur=1992.0ms fps=120.0 median=8.32ms p95=8.60ms max=12.00ms slow(>12ms)=0 chrome=native window=main part=5 link=8.34ms
+phases: autoscroll window=main sync=0.15/0.22/0.32 render=1.01/1.32/4.34 swap=0.10/0.22/0.34 begin=0.03/0.04/0.06 polish=0.14/0.19/0.66 mainLate=-0.90/-0.80/-0.75
+chrome-trace: saved trace-*.csv: 1403 Qt frames (1401 presented), 8454 native rows, 22 animations, 0 events
+frames: autoscroll n=131 dur=1083.7ms fps=120.0 median=8.36ms p95=8.59ms max=10.20ms slow(>12ms)=0 chrome=native window=main part=6 (end) link=8.34ms
+phases: autoscroll window=main sync=0.17/0.22/0.29 render=1.02/1.24/2.87 swap=0.10/0.21/0.31 begin=0.03/0.05/0.07 polish=0.13/0.18/0.19 mainLate=-0.90/-0.84/-0.80
+The app terminated with the exit code 0.

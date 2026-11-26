@@ -1,0 +1,741 @@
+20:19:58  Acquired tunnel connection to device.
+20:19:58  Enabling developer disk image services.
+20:20:00  Acquired usage assertion.
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 12c5d8920 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items nav-anim=driven
+2026-10-26 20:20:01.520 NativeShell[18096:3766417] a11y: log on, VoiceOver off
+invalid accessible interface:  QAccessibleInterface(0x12dcf1200 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf0cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dea0200 invalid)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+NowPlaying: window created in 42.1 ms
+invalid accessible interface:  QAccessibleInterface(0x12dff2680 invalid)
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 12c5d8920 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=20.84ms age=573ms
+NowPlaying: warm-up frame 36.8 ms after show
+2026-10-26 20:20:03.999 NativeShell[18096:3766417] a11y: audit action {"action":"info","label":"","voiceOver":false,"uikitDefaults":false}
+qml: a11y-audit: info {"action":"info","label":"","uikitDefaults":false,"voiceOver":false}
+qml: a11y-audit: home elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: home #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: home #1 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: home #2 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: home #3 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: home #4 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: home #5 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: home #6 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: home #7 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: home #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: home #9 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: home #10 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: home #11 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: home #12 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: home #13 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: home #14 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: home #15 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: home #16 Qt qt "Blur: Off" value="" traits=button frame=61.0,745.0,87.0,36.0
+qml: a11y-audit: home #17 Qt qt "Scroll" value="" traits=button frame=156.0,745.0,65.0,36.0
+qml: a11y-audit: home #18 Qt qt "Native" value="" traits=button frame=230.0,745.0,62.0,36.0
+qml: a11y-audit: home #19 Qt qt "82 fps" value="" traits=staticText frame=300.0,745.0,70.0,36.0
+qml: a11y-audit: home #20 UIKit player "Song 1, Artist 1" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: home #21 UIKit player "Play" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: home #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: home posts []
+qml: a11y-audit: check PASS home: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS home: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS home: frames not empty 
+qml: a11y-audit: home off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS home: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP home: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS home: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS home: no element for the Qt window itself 
+qml: a11y-audit: check PASS home: Qt's element list is current 
+qml: a11y-audit: check PASS home: each visible row one element (label, button, frame) 8/8
+qml: a11y-audit: check PASS home: rows top to bottom Song 1,Song 2,Song 3,Song 4,Song 5,Song 6,Song 7,Song 8,Song 9,Song 10,Song 11,Song 12,Song 13,Song 14,Song 15
+qml: a11y-audit: check PASS home: rows in one run (nothing read between them) 
+qml: a11y-audit: check PASS home: no rows a screen or more away 
+qml: a11y-audit: check PASS home: only rows of the shown page 
+qml: a11y-audit: check PASS home: pills are buttons Blur: Off,Scroll,Nativ
+qml: a11y-audit: check PASS home: fps pill is text 
+qml: a11y-audit: check PASS home: player bar song is a button "Song 1, Artist 1"[button] "Play"[button] "Next"[button]
+qml: a11y-audit: check PASS home: player bar 'Play' and 'Next' buttons 
+2026-10-26 20:20:04.011 NativeShell[18096:3766417] a11y: audit action {"view":{"owner":"UIKit","class":"_UITabButton"},"label":"","element":{"label":"Song 10, Artist 10, Album 10","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":805,"value":"","owner":"Qt","h":76,"group":"qt","py":843,"px":215,"w":430,"x":0},"action":"hit"}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 10, Artist 10, Album 10","owner":"Qt","px":215,"py":843,"traits":["button"],"value":"","w":430,"x":0,"y":805},"label":"","view":{"class":"_UITabButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS home: tab bar: a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UITabButton","owner":"UIKit"}
+qml: a11y-audit: check SKIP home: tab bar items, current tab selected UIKit's elements need VoiceOver
+2026-10-26 20:20:04.012 NativeShell[18096:3766417] a11y: audit action {"view":{"class":"QUIMetalView","owner":"Qt"},"label":"","element":{"label":"Song 1, Artist 1, Album 1","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":121,"value":"","owner":"Qt","h":76,"group":"qt","py":159,"px":215,"w":430,"x":0},"action":"hit"}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 1, Artist 1, Album 1","owner":"Qt","px":215,"py":159,"traits":["button"],"value":"","w":430,"x":0,"y":121},"label":"","view":{"class":"QUIMetalView","owner":"Qt"}}
+qml: a11y-audit: check PASS home: touch on a row finds the row, a tap goes to Qt {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 1, Artist 1, Album 1","owner":"Qt","px":215,"py":159,"traits":["button"],"value":"","w":430,"x":0,"y":121},"label":"","view":{"class":"QUIMetalView","owner":"Qt"}}
+2026-10-26 20:20:04.012 NativeShell[18096:3766417] a11y: audit action {"view":{"owner":"UIKit","class":"UIButton"},"label":"","element":{"label":"Play","class":"UIButton","frameFromView":true,"hint":"","traits":["button"],"y":806.33333333333337,"value":"","owner":"UIKit","h":21.333333333333371,"group":"player","py":817,"px":333,"w":40,"x":313},"action":"hit"}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"UIButton","frameFromView":true,"group":"player","h":21.33333333333337,"hint":"","label":"Play","owner":"UIKit","px":333,"py":817,"traits":["button"],"value":"","w":40,"x":313,"y":806.3333333333334},"label":"","view":{"class":"UIButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS home: touch on play finds play, a tap goes to UIKit {"action":"hit","element":{"class":"UIButton","frameFromView":true,"group":"player","h":21.33333333333337,"hint":"","label":"Play","owner":"UIKit","px":333,"py":817,"traits":["button"],"value":"","w":40,"x":313,"y":806.3333333333334},"label":"","view":{"class":"UIButton","owner":"UIKit"}}
+2026-10-26 20:20:05.320 NativeShell[18096:3766417] a11y: scroll 3 -> page forward
+2026-10-26 20:20:05.320 NativeShell[18096:3766417] a11y: audit action {"chain":["QMacAccessibilityElement"],"found":true,"action":"scrollUp","handled":true,"by":"QMacAccessibilityElement","label":"Song 1,","element":{"label":"Song 1, Artist 1, Album 1","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":121,"value":"","owner":"Qt","h":76,"group":"qt","py":159,"px":215,"w":430,"x":0}}
+qml: a11y-audit: action scrollUp "Song 1," qt {"action":"scrollUp","by":"QMacAccessibilityElement","chain":["QMacAccessibilityElement"],"element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 1, Artist 1, Album 1","owner":"Qt","px":215,"py":159,"traits":["button"],"value":"","w":430,"x":0,"y":121},"found":true,"handled":true,"label":"Song 1,"}
+2026-10-26 20:20:05.322 NativeShell[18096:3766417] a11y: post layoutChanged -> Song 9, Artist 9, Album 9
+2026-10-26 20:20:05.322 NativeShell[18096:3766417] a11y: post pageScrolled -> Rows 9 to 16 of 400
+invalid accessible interface:  QAccessibleInterface(0x12c5efd00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a02c0 invalid)
+qml: a11y-audit: scrolled elements 29 nav 1 qt 25 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: scrolled #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: scrolled #1 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,-343.0,430.0,76.0
+qml: a11y-audit: scrolled #2 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,-267.0,430.0,76.0
+qml: a11y-audit: scrolled #3 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,-191.0,430.0,76.0
+qml: a11y-audit: scrolled #4 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,-115.0,430.0,76.0
+qml: a11y-audit: scrolled #5 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,-39.0,430.0,76.0
+qml: a11y-audit: scrolled #6 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,37.0,430.0,76.0
+qml: a11y-audit: scrolled #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,113.0,430.0,76.0
+qml: a11y-audit: scrolled #8 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,189.0,430.0,76.0
+qml: a11y-audit: scrolled #9 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,265.0,430.0,76.0
+qml: a11y-audit: scrolled #10 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,341.0,430.0,76.0
+qml: a11y-audit: scrolled #11 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,417.0,430.0,76.0
+qml: a11y-audit: scrolled #12 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,493.0,430.0,76.0
+qml: a11y-audit: scrolled #13 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,569.0,430.0,76.0
+qml: a11y-audit: scrolled #14 Qt qt "Song 16, Artist 16, Album 16" value="" traits=button frame=0.0,645.0,430.0,76.0
+qml: a11y-audit: scrolled #15 Qt qt "Song 17, Artist 17, Album 17" value="" traits=button frame=0.0,721.0,430.0,76.0
+qml: a11y-audit: scrolled #16 Qt qt "Song 18, Artist 18, Album 18" value="" traits=button frame=0.0,797.0,430.0,76.0
+qml: a11y-audit: scrolled #17 Qt qt "Song 19, Artist 19, Album 19" value="" traits=button frame=0.0,873.0,430.0,76.0
+qml: a11y-audit: scrolled #18 Qt qt "Song 20, Artist 20, Album 20" value="" traits=button frame=0.0,949.0,430.0,76.0
+qml: a11y-audit: scrolled #19 Qt qt "Song 21, Artist 21, Album 21" value="" traits=button frame=0.0,1025.0,430.0,76.0
+qml: a11y-audit: scrolled #20 Qt qt "Song 22, Artist 22, Album 22" value="" traits=button frame=0.0,1101.0,430.0,76.0
+qml: a11y-audit: scrolled #21 Qt qt "Song 23, Artist 23, Album 23" value="" traits=button frame=0.0,1177.0,430.0,76.0
+qml: a11y-audit: scrolled #22 Qt qt "Blur: Off" value="" traits=button frame=61.0,745.0,87.0,36.0
+qml: a11y-audit: scrolled #23 Qt qt "Scroll" value="" traits=button frame=156.0,745.0,65.0,36.0
+qml: a11y-audit: scrolled #24 Qt qt "Native" value="" traits=button frame=230.0,745.0,62.0,36.0
+qml: a11y-audit: scrolled #25 Qt qt "82 fps" value="" traits=staticText frame=300.0,745.0,70.0,36.0
+qml: a11y-audit: scrolled #26 UIKit player "Song 1, Artist 1" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: scrolled #27 UIKit player "Play" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: scrolled #28 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: scrolled posts [{"element":true,"kind":"layoutChanged","label":"Song 9, Artist 9, Album 9"},{"element":false,"kind":"pageScrolled","label":"Rows 9 to 16 of 400"}]
+qml: a11y-audit: check PASS scroll up: handled, list one page further dy 616.0
+qml: a11y-audit: check PASS scroll up: page announced 
+qml: a11y-audit: check PASS scroll up: focus on the first visible row 
+qml: a11y-audit: check PASS scrolled: each visible row one element (label, button, frame) 8/8
+qml: a11y-audit: check PASS scrolled: rows top to bottom Song 3,Song 4,Song 5,Song 6,Song 7,Song 8,Song 9,Song 10,Song 11,Song 12,Song 13,Song 14,Song 15,Song 16,Song 17,Song 18,Song 19,Song 20,Song 21,Song 22,Song 23
+qml: a11y-audit: check PASS scrolled: rows in one run (nothing read between them) 
+qml: a11y-audit: check PASS scrolled: no rows a screen or more away 
+qml: a11y-audit: check PASS scrolled: only rows of the shown page 
+2026-10-26 20:20:06.626 NativeShell[18096:3766417] a11y: scroll 3 -> page forward
+2026-10-26 20:20:06.626 NativeShell[18096:3766417] a11y: audit action {"chain":["QMacAccessibilityElement"],"found":true,"action":"scrollUp","handled":true,"by":"QMacAccessibilityElement","label":"Song 9,","element":{"label":"Song 9, Artist 9, Album 9","value":"","h":76,"px":215,"owner":"Qt","x":0,"w":430,"traits":["button"],"class":"QMacAccessibilityElement","py":151,"hint":"","group":"qt","frameFromView":false,"y":113}}
+qml: a11y-audit: action scrollUp "Song 9," qt {"action":"scrollUp","by":"QMacAccessibilityElement","chain":["QMacAccessibilityElement"],"element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 9, Artist 9, Album 9","owner":"Qt","px":215,"py":151,"traits":["button"],"value":"","w":430,"x":0,"y":113},"found":true,"handled":true,"label":"Song 9,"}
+2026-10-26 20:20:06.627 NativeShell[18096:3766417] a11y: post layoutChanged -> Song 17, Artist 17, Album 17
+2026-10-26 20:20:06.627 NativeShell[18096:3766417] a11y: post pageScrolled -> Rows 17 to 24 of 400
+invalid accessible interface:  QAccessibleInterface(0x12d1a0580 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a07c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0a00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0e00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0f40 invalid)
+2026-10-26 20:20:07.920 NativeShell[18096:3766417] a11y: scroll 4 -> page back
+2026-10-26 20:20:07.921 NativeShell[18096:3766417] a11y: audit action {"chain":["QMacAccessibilityElement"],"found":true,"action":"scrollDown","handled":true,"by":"QMacAccessibilityElement","label":"Song 17,","element":{"label":"Song 17, Artist 17, Album 17","value":"","h":76,"px":215,"owner":"Qt","x":0,"w":430,"traits":["button"],"class":"QMacAccessibilityElement","py":151,"hint":"","group":"qt","frameFromView":false,"y":113}}
+qml: a11y-audit: action scrollDown "Song 17," qt {"action":"scrollDown","by":"QMacAccessibilityElement","chain":["QMacAccessibilityElement"],"element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 17, Artist 17, Album 17","owner":"Qt","px":215,"py":151,"traits":["button"],"value":"","w":430,"x":0,"y":113},"found":true,"handled":true,"label":"Song 17,"}
+2026-10-26 20:20:07.922 NativeShell[18096:3766417] a11y: post layoutChanged -> Song 9, Artist 9, Album 9
+2026-10-26 20:20:07.922 NativeShell[18096:3766417] a11y: post pageScrolled -> Rows 9 to 16 of 400
+invalid accessible interface:  QAccessibleInterface(0x12d1a0700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a08c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0bc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0e00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f4100 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f4f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f4480 invalid)
+qml: a11y-audit: scrolled back elements 26 nav 1 qt 22 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: scrolled back #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: scrolled back #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,337.0,430.0,76.0
+qml: a11y-audit: scrolled back #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,413.0,430.0,76.0
+qml: a11y-audit: scrolled back #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,489.0,430.0,76.0
+qml: a11y-audit: scrolled back #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,565.0,430.0,76.0
+qml: a11y-audit: scrolled back #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,641.0,430.0,76.0
+qml: a11y-audit: scrolled back #6 Qt qt "Song 16, Artist 16, Album 16" value="" traits=button frame=0.0,717.0,430.0,76.0
+qml: a11y-audit: scrolled back #7 Qt qt "Song 17, Artist 17, Album 17" value="" traits=button frame=0.0,793.0,430.0,76.0
+qml: a11y-audit: scrolled back #8 Qt qt "Song 18, Artist 18, Album 18" value="" traits=button frame=0.0,869.0,430.0,76.0
+qml: a11y-audit: scrolled back #9 Qt qt "Song 19, Artist 19, Album 19" value="" traits=button frame=0.0,945.0,430.0,76.0
+qml: a11y-audit: scrolled back #10 Qt qt "Song 20, Artist 20, Album 20" value="" traits=button frame=0.0,1021.0,430.0,76.0
+qml: a11y-audit: scrolled back #11 Qt qt "Song 21, Artist 21, Album 21" value="" traits=button frame=0.0,1097.0,430.0,76.0
+qml: a11y-audit: scrolled back #12 Qt qt "Song 22, Artist 22, Album 22" value="" traits=button frame=0.0,1173.0,430.0,76.0
+qml: a11y-audit: scrolled back #13 Qt qt "Song 23, Artist 23, Album 23" value="" traits=button frame=0.0,1249.0,430.0,76.0
+qml: a11y-audit: scrolled back #14 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,261.0,430.0,76.0
+qml: a11y-audit: scrolled back #15 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,185.0,430.0,76.0
+qml: a11y-audit: scrolled back #16 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,109.0,430.0,76.0
+qml: a11y-audit: scrolled back #17 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,33.0,430.0,76.0
+qml: a11y-audit: scrolled back #18 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,-43.0,430.0,76.0
+qml: a11y-audit: scrolled back #19 Qt qt "Blur: Off" value="" traits=button frame=60.0,745.0,87.0,36.0
+qml: a11y-audit: scrolled back #20 Qt qt "Scroll" value="" traits=button frame=155.0,745.0,65.0,36.0
+qml: a11y-audit: scrolled back #21 Qt qt "Native" value="" traits=button frame=229.0,745.0,62.0,36.0
+qml: a11y-audit: scrolled back #22 Qt qt "49 fps" value="" traits=staticText frame=299.0,745.0,71.0,36.0
+qml: a11y-audit: scrolled back #23 UIKit player "Song 1, Artist 1" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: scrolled back #24 UIKit player "Play" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: scrolled back #25 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: scrolled back posts [{"element":true,"kind":"layoutChanged","label":"Song 9, Artist 9, Album 9"},{"element":false,"kind":"pageScrolled","label":"Rows 9 to 16 of 400"}]
+qml: a11y-audit: check PASS scroll down: handled, list one page back dy -680.0
+qml: a11y-audit: check PASS scrolled back: each visible row one element (label, button, frame) 8/8
+qml: a11y-audit: check FAIL scrolled back: rows top to bottom Song 11,Song 12,Song 13,Song 14,Song 15,Song 16,Song 17,Song 18,Song 19,Song 20,Song 21,Song 22,Song 23,Song 10,Song 9,Song 8,Song 7,Song 6
+qml: a11y-audit: check PASS scrolled back: rows in one run (nothing read between them) 
+qml: a11y-audit: check PASS scrolled back: no rows a screen or more away 
+qml: a11y-audit: check PASS scrolled back: only rows of the shown page 
+invalid accessible interface:  QAccessibleInterface(0x12d1a2b80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0280 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff1b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff28c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12de0bf00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12de0b740 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12de0bdc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12de0b2c0 invalid)
+2026-10-26 20:20:10.518 NativeShell[18096:3766417] a11y: focus on Song 11, Artist 11, Album 11 scrolls the list by 164.0
+2026-10-26 20:20:10.518 NativeShell[18096:3766417] a11y: audit action {"found":true,"action":"focus","element":{"label":"Song 11, Artist 11, Album 11","value":"","h":76,"px":215,"owner":"Qt","x":0,"w":430,"traits":["button"],"class":"QMacAccessibilityElement","py":919,"hint":"","group":"qt","frameFromView":false,"y":881},"handled":true,"label":"Song 11, Artist 11, Album 11"}
+qml: a11y-audit: action focus "Song 11, Artist 11, Album 11" qt {"action":"focus","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 11, Artist 11, Album 11","owner":"Qt","px":215,"py":919,"traits":["button"],"value":"","w":430,"x":0,"y":881},"found":true,"handled":true,"label":"Song 11, Artist 11, Album 11"}
+qml: a11y-audit: check PASS focus below the bars scrolls the row into view Song 11 dy 164.0
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+2026-10-26 20:20:11.846 NativeShell[18096:3766417] a11y: audit action {"found":true,"action":"activate","element":{"label":"Song 4, Artist 4, Album 4","value":"","h":76,"px":215,"owner":"Qt","x":0,"w":430,"traits":["button"],"class":"QMacAccessibilityElement","py":387,"hint":"","group":"qt","frameFromView":false,"y":349},"handled":true,"label":"Song 4,"}
+qml: a11y-audit: action activate "Song 4," qt {"action":"activate","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 4, Artist 4, Album 4","owner":"Qt","px":215,"py":387,"traits":["button"],"value":"","w":430,"x":0,"y":349},"found":true,"handled":true,"label":"Song 4,"}
+qml: a11y-audit: check PASS activate 'Song 4,' handled by the element 
+SystemMedia: session active, other audio playing: false
+invalid accessible interface:  QAccessibleInterface(0x12c75b4c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c75b940 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c75ba80 invalid)
+2026-10-26 20:20:12.366 NativeShell[18096:3766417] a11y: post screenChanged -> Song 4
+qml: a11y-audit: detail elements 24 nav 1 qt 20 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 2 player closed
+qml: a11y-audit: detail #0 UIKit nav "Song 4" value="" traits=header frame=186.8,70.8,56.3,20.3
+qml: a11y-audit: detail #1 Qt qt "Song 4" value="" traits=header frame=175.0,483.0,79.0,29.0
+qml: a11y-audit: detail #2 Qt qt "Artist 4" value="" traits=staticText frame=187.0,518.0,56.0,22.0
+qml: a11y-audit: detail #3 Qt qt "Track 1" value="" traits=staticText frame=0.0,560.0,430.0,52.0
+qml: a11y-audit: detail #4 Qt qt "Track 2" value="" traits=staticText frame=0.0,612.0,430.0,52.0
+qml: a11y-audit: detail #5 Qt qt "Track 3" value="" traits=staticText frame=0.0,664.0,430.0,52.0
+qml: a11y-audit: detail #6 Qt qt "Track 4" value="" traits=staticText frame=0.0,716.0,430.0,52.0
+qml: a11y-audit: detail #7 Qt qt "Track 5" value="" traits=staticText frame=0.0,768.0,430.0,52.0
+qml: a11y-audit: detail #8 Qt qt "Track 6" value="" traits=staticText frame=0.0,820.0,430.0,52.0
+qml: a11y-audit: detail #9 Qt qt "Track 7" value="" traits=staticText frame=0.0,872.0,430.0,52.0
+qml: a11y-audit: detail #10 Qt qt "Track 8" value="" traits=staticText frame=0.0,924.0,430.0,52.0
+qml: a11y-audit: detail #11 Qt qt "Track 9" value="" traits=staticText frame=0.0,976.0,430.0,52.0
+qml: a11y-audit: detail #12 Qt qt "Track 10" value="" traits=staticText frame=0.0,1028.0,430.0,52.0
+qml: a11y-audit: detail #13 Qt qt "Track 11" value="" traits=staticText frame=0.0,1080.0,430.0,52.0
+qml: a11y-audit: detail #14 Qt qt "Track 12" value="" traits=staticText frame=0.0,1132.0,430.0,52.0
+qml: a11y-audit: detail #15 Qt qt "Track 13" value="" traits=staticText frame=0.0,1184.0,430.0,52.0
+qml: a11y-audit: detail #16 Qt qt "Track 14" value="" traits=staticText frame=0.0,1236.0,430.0,52.0
+qml: a11y-audit: detail #17 Qt qt "Blur: Off" value="" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: detail #18 Qt qt "Scroll" value="" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: detail #19 Qt qt "Native" value="" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: detail #20 Qt qt "114 fps" value="" traits=staticText frame=297.0,745.0,75.0,36.0
+qml: a11y-audit: detail #21 UIKit player "Song 4, Artist 4" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: detail #22 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: detail #23 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: detail posts [{"element":true,"kind":"screenChanged","label":"Song 4"}]
+qml: a11y-audit: check PASS detail: page pushed 
+qml: a11y-audit: check PASS detail: Qt content in the tree 20 Qt elements
+qml: a11y-audit: check PASS detail: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS detail: frames not empty 
+qml: a11y-audit: detail off screen 6 Track 9 | Track 10 | Track 11 | Track 12 | Track 13 | Track 14
+qml: a11y-audit: check PASS detail: title 'Song 4' in the navigation bar, header header
+2026-10-26 20:20:13.123 NativeShell[18096:3766417] a11y: audit action {"action":"hit","label":"","view":{"class":"_UIButtonBarButton","owner":"UIKit"}}
+qml: a11y-audit: action hit ""  {"action":"hit","label":"","view":{"class":"_UIButtonBarButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS detail: back button: a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UIButtonBarButton","owner":"UIKit"}
+qml: a11y-audit: check PASS detail: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS detail: no element for the Qt window itself 
+qml: a11y-audit: check PASS detail: Qt's element list is current 
+qml: a11y-audit: check PASS detail: Qt heading 'Song 4' 
+qml: a11y-audit: check PASS detail: artist and tracks 
+qml: a11y-audit: check PASS detail: page below not in the tree 
+qml: a11y-audit: check PASS detail: screen change to the title [{"element":true,"kind":"screenChanged","label":"Song 4"}]
+2026-10-26 20:20:13.126 NativeShell[18096:3766417] a11y: escape -> handled
+2026-10-26 20:20:13.126 NativeShell[18096:3766417] a11y: audit action {"by":"QIOSViewController","label":"Track 1","handled":true,"action":"escape","element":{"label":"Track 1","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["staticText"],"y":560,"value":"","owner":"Qt","h":52,"group":"qt","py":586,"px":215,"w":430,"x":0},"found":true,"chain":["QMacAccessibilityElement","QUIMetalView","QIOSDesktopManagerView","QIOSViewController"]}
+qml: a11y-audit: action escape "Track 1" qt {"action":"escape","by":"QIOSViewController","chain":["QMacAccessibilityElement","QUIMetalView","QIOSDesktopManagerView","QIOSViewController"],"element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":52,"hint":"","label":"Track 1","owner":"Qt","px":215,"py":586,"traits":["staticText"],"value":"","w":430,"x":0,"y":560},"found":true,"handled":true,"label":"Track 1"}
+qml: a11y-audit: check PASS escape on the page handled QIOSViewController
+2026-10-26 20:20:13.634 NativeShell[18096:3766417] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x12dcf1a00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf2840 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5eca80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ed040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ee580 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5eca40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ec1c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ee700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5eff40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5edb00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ec780 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dea3ac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dea3d00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dea22c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dea3c80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c75b400 invalid)
+qml: a11y-audit: after escape elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: after escape #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: after escape #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: after escape #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: after escape #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: after escape #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: after escape #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: after escape #6 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: after escape #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: after escape #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: after escape #9 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: after escape #10 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: after escape #11 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: after escape #12 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: after escape #13 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: after escape #14 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: after escape #15 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: after escape #16 Qt qt "Blur: Off" value="" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: after escape #17 Qt qt "Scroll" value="" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: after escape #18 Qt qt "Native" value="" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: after escape #19 Qt qt "114 fps" value="" traits=staticText frame=297.0,745.0,75.0,36.0
+qml: a11y-audit: after escape #20 UIKit player "Song 4, Artist 4" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: after escape #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: after escape #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: after escape posts [{"element":true,"kind":"screenChanged","label":"Home"}]
+qml: a11y-audit: check PASS escape: back on the list 
+qml: a11y-audit: check PASS after escape: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS after escape: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS after escape: frames not empty 
+qml: a11y-audit: after escape off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS after escape: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP after escape: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS after escape: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS after escape: no element for the Qt window itself 
+qml: a11y-audit: check PASS after escape: Qt's element list is current 
+qml: a11y-audit: check PASS escape: screen change to the title [{"element":true,"kind":"screenChanged","label":"Home"}]
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+Could not create a11y element for QAccessibleInterface(0x0) with window QWindow(0x0) and platform window QPlatformSurface(0x0)
+2026-10-26 20:20:14.454 NativeShell[18096:3766417] a11y: audit action {"element":{"px":215,"y":425,"w":430,"x":0,"traits":["button"],"py":463,"value":"","owner":"Qt","frameFromView":false,"h":76,"label":"Song 5, Artist 5, Album 5","group":"qt","class":"QMacAccessibilityElement","hint":""},"found":true,"handled":true,"label":"Song 5,","action":"activate"}
+qml: a11y-audit: action activate "Song 5," qt {"action":"activate","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 5, Artist 5, Album 5","owner":"Qt","px":215,"py":463,"traits":["button"],"value":"","w":430,"x":0,"y":425},"found":true,"handled":true,"label":"Song 5,"}
+qml: a11y-audit: check PASS activate 'Song 5,' handled by the element 
+SystemMedia: session active, other audio playing: false
+2026-10-26 20:20:14.965 NativeShell[18096:3766417] a11y: post screenChanged -> Song 5
+qml: a11y-audit: detail 2 elements 24 nav 1 qt 20 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 2 player closed
+qml: a11y-audit: detail 2 #0 UIKit nav "Song 5" value="" traits=header frame=187.2,70.8,55.7,20.3
+qml: a11y-audit: detail 2 #1 Qt qt "Song 5" value="" traits=header frame=176.0,483.0,79.0,29.0
+qml: a11y-audit: detail 2 #2 Qt qt "Artist 5" value="" traits=staticText frame=187.0,518.0,55.0,22.0
+qml: a11y-audit: detail 2 #3 Qt qt "Track 1" value="" traits=staticText frame=0.0,560.0,430.0,52.0
+qml: a11y-audit: detail 2 #4 Qt qt "Track 2" value="" traits=staticText frame=0.0,612.0,430.0,52.0
+qml: a11y-audit: detail 2 #5 Qt qt "Track 3" value="" traits=staticText frame=0.0,664.0,430.0,52.0
+qml: a11y-audit: detail 2 #6 Qt qt "Track 4" value="" traits=staticText frame=0.0,716.0,430.0,52.0
+qml: a11y-audit: detail 2 #7 Qt qt "Track 5" value="" traits=staticText frame=0.0,768.0,430.0,52.0
+qml: a11y-audit: detail 2 #8 Qt qt "Track 6" value="" traits=staticText frame=0.0,820.0,430.0,52.0
+qml: a11y-audit: detail 2 #9 Qt qt "Track 7" value="" traits=staticText frame=0.0,872.0,430.0,52.0
+qml: a11y-audit: detail 2 #10 Qt qt "Track 8" value="" traits=staticText frame=0.0,924.0,430.0,52.0
+qml: a11y-audit: detail 2 #11 Qt qt "Track 9" value="" traits=staticText frame=0.0,976.0,430.0,52.0
+qml: a11y-audit: detail 2 #12 Qt qt "Track 10" value="" traits=staticText frame=0.0,1028.0,430.0,52.0
+qml: a11y-audit: detail 2 #13 Qt qt "Track 11" value="" traits=staticText frame=0.0,1080.0,430.0,52.0
+qml: a11y-audit: detail 2 #14 Qt qt "Track 12" value="" traits=staticText frame=0.0,1132.0,430.0,52.0
+qml: a11y-audit: detail 2 #15 Qt qt "Track 13" value="" traits=staticText frame=0.0,1184.0,430.0,52.0
+qml: a11y-audit: detail 2 #16 Qt qt "Track 14" value="" traits=staticText frame=0.0,1236.0,430.0,52.0
+qml: a11y-audit: detail 2 #17 Qt qt "Blur: Off" value="" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: detail 2 #18 Qt qt "Scroll" value="" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: detail 2 #19 Qt qt "Native" value="" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: detail 2 #20 Qt qt "121 fps" value="" traits=staticText frame=297.0,745.0,74.0,36.0
+qml: a11y-audit: detail 2 #21 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: detail 2 #22 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: detail 2 #23 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: detail 2 posts [{"element":true,"kind":"screenChanged","label":"Song 5"}]
+qml: a11y-audit: check SKIP native back button found, activated UIKit's elements need VoiceOver
+2026-10-26 20:20:15.723 NativeShell[18096:3766417] a11y: audit action {"action":"hit","view":{"owner":"UIKit","class":"_UIButtonBarButton"},"label":""}
+qml: a11y-audit: action hit ""  {"action":"hit","label":"","view":{"class":"_UIButtonBarButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS native back: a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UIButtonBarButton","owner":"UIKit"}
+qml: a11y-audit: fallback native back tap
+2026-10-26 20:20:16.234 NativeShell[18096:3766417] a11y: post screenChanged -> Home
+invalid accessible interface:  QAccessibleInterface(0x130ca3b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3b00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3d40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3dc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3e80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3f80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff2cc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff2480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f5780 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f58c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff1f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff1b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3b80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3880 invalid)
+qml: a11y-audit: after back elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: after back #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: after back #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: after back #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: after back #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: after back #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: after back #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: after back #6 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: after back #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: after back #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: after back #9 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: after back #10 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: after back #11 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: after back #12 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: after back #13 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: after back #14 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: after back #15 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: after back #16 Qt qt "Blur: Off" value="" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: after back #17 Qt qt "Scroll" value="" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: after back #18 Qt qt "Native" value="" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: after back #19 Qt qt "118 fps" value="" traits=staticText frame=297.0,745.0,75.0,36.0
+qml: a11y-audit: after back #20 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: after back #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: after back #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: after back posts [{"element":true,"kind":"screenChanged","label":"Home"}]
+qml: a11y-audit: check PASS native back: back on the list 
+qml: a11y-audit: check PASS after back: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS after back: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS after back: frames not empty 
+qml: a11y-audit: after back off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS after back: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP after back: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS after back: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS after back: no element for the Qt window itself 
+qml: a11y-audit: check PASS after back: Qt's element list is current 
+qml: a11y-audit: check PASS native back: screen change to the title [{"element":true,"kind":"screenChanged","label":"Home"}]
+qml: a11y-audit: check SKIP activate 'Radio' tab UIKit's elements need VoiceOver
+2026-10-26 20:20:17.022 NativeShell[18096:3766417] a11y: audit action {"element":{"px":215,"y":805,"w":430,"x":0,"traits":["button"],"py":843,"value":"","owner":"Qt","frameFromView":false,"h":76,"label":"Song 10, Artist 10, Album 10","group":"qt","class":"QMacAccessibilityElement","hint":""},"label":"","action":"hit","view":{"owner":"UIKit","class":"_UITabButton"}}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 10, Artist 10, Album 10","owner":"Qt","px":215,"py":843,"traits":["button"],"value":"","w":430,"x":0,"y":805},"label":"","view":{"class":"_UITabButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS tab 'Radio': a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UITabButton","owner":"UIKit"}
+qml: a11y-audit: fallback Radio
+invalid accessible interface:  QAccessibleInterface(0x12dff1b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff1b80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff2ec0 invalid)
+qml: a11y-audit: radio elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 1 depth 1 player closed
+qml: a11y-audit: radio #0 UIKit nav "Radio" value="" traits=header frame=192.5,70.8,45.0,20.3
+qml: a11y-audit: radio #1 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: radio #2 Qt qt "Song 152, Artist 4, Album 8" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: radio #3 Qt qt "Song 303, Artist 7, Album 15" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: radio #4 Qt qt "Song 54, Artist 17, Album 6" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: radio #5 Qt qt "Song 205, Artist 20, Album 13" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: radio #6 Qt qt "Song 356, Artist 23, Album 20" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: radio #7 Qt qt "Song 107, Artist 33, Album 11" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: radio #8 Qt qt "Song 258, Artist 36, Album 18" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: radio #9 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: radio #10 Qt qt "Song 160, Artist 12, Album 16" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: radio #11 Qt qt "Song 311, Artist 15, Album 23" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: radio #12 Qt qt "Song 62, Artist 25, Album 14" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: radio #13 Qt qt "Song 213, Artist 28, Album 21" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: radio #14 Qt qt "Song 364, Artist 31, Album 4" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: radio #15 Qt qt "Song 115, Artist 4, Album 19" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: radio #16 Qt qt "Blur: Off" value="" traits=button frame=58.0,745.0,87.0,36.0
+qml: a11y-audit: radio #17 Qt qt "Scroll" value="" traits=button frame=153.0,745.0,65.0,36.0
+qml: a11y-audit: radio #18 Qt qt "Native" value="" traits=button frame=227.0,745.0,62.0,36.0
+qml: a11y-audit: radio #19 Qt qt "118 fps" value="" traits=staticText frame=297.0,745.0,75.0,36.0
+qml: a11y-audit: radio #20 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: radio #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: radio #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: radio posts []
+qml: a11y-audit: check PASS radio: tab selected 
+qml: a11y-audit: check PASS radio: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS radio: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS radio: frames not empty 
+qml: a11y-audit: radio off screen 4 Song 62, Artist 25, Album 14 | Song 213, Artist 28, Album 21 | Song 364, Artist 31, Album 4 | Song 115, Artist 4, Album 19
+qml: a11y-audit: check PASS radio: title 'Radio' in the navigation bar, header header
+qml: a11y-audit: check SKIP radio: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS radio: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS radio: no element for the Qt window itself 
+qml: a11y-audit: check PASS radio: Qt's element list is current 
+qml: a11y-audit: check PASS radio: each visible row one element (label, button, frame) 8/8
+qml: a11y-audit: check PASS radio: rows top to bottom Song 1,Song 152,Song 303,Song 54,Song 205,Song 356,Song 107,Song 258,Song 9,Song 160,Song 311,Song 62,Song 213,Song 364,Song 115
+qml: a11y-audit: check PASS radio: rows in one run (nothing read between them) 
+qml: a11y-audit: check PASS radio: no rows a screen or more away 
+qml: a11y-audit: check PASS radio: only rows of the shown page 
+qml: a11y-audit: check PASS radio: player bar song is a button "Song 5, Artist 5"[button] "Pause"[button] "Next"[button]
+qml: a11y-audit: check PASS radio: player bar 'Pause' and 'Next' buttons 
+2026-10-26 20:20:18.324 NativeShell[18096:3766417] a11y: audit action {"action":"hit","element":{"label":"Song 160, Artist 12, Album 16","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":805,"value":"","owner":"Qt","h":76,"group":"qt","py":843,"px":215,"w":430,"x":0},"view":{"class":"_UITabButton","owner":"UIKit"},"label":""}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 160, Artist 12, Album 16","owner":"Qt","px":215,"py":843,"traits":["button"],"value":"","w":430,"x":0,"y":805},"label":"","view":{"class":"_UITabButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS radio: tab bar: a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UITabButton","owner":"UIKit"}
+qml: a11y-audit: check SKIP radio: tab bar items, current tab selected UIKit's elements need VoiceOver
+qml: a11y-audit: check SKIP activate 'Search' tab UIKit's elements need VoiceOver
+2026-10-26 20:20:18.325 NativeShell[18096:3766417] a11y: audit action {"action":"hit","element":{"label":"Song 160, Artist 12, Album 16","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":805,"value":"","owner":"Qt","h":76,"group":"qt","py":843,"px":215,"w":430,"x":0},"view":{"owner":"UIKit","class":"_UITabButton"},"label":""}
+qml: a11y-audit: action hit ""  {"action":"hit","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qt","h":76,"hint":"","label":"Song 160, Artist 12, Album 16","owner":"Qt","px":215,"py":843,"traits":["button"],"value":"","w":430,"x":0,"y":805},"label":"","view":{"class":"_UITabButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS tab 'Search': a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UITabButton","owner":"UIKit"}
+qml: a11y-audit: fallback Search
+invalid accessible interface:  QAccessibleInterface(0x12dff2a40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff2700 invalid)
+invalid accessible interface:  QAccessibleInterface(0x130ca3280 invalid)
+qml: a11y-audit: search elements 9 nav 1 qt 5 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 3 depth 1 player closed
+qml: a11y-audit: search #0 UIKit nav "Search" value="" traits=header frame=187.2,70.8,55.7,20.3
+qml: a11y-audit: search #1 Qt qt "Search" value="" traits=staticText frame=183.0,452.0,65.0,27.0
+qml: a11y-audit: search #2 Qt qt "Blur: Off" value="" traits=button frame=57.0,745.0,87.0,36.0
+qml: a11y-audit: search #3 Qt qt "Scroll" value="" traits=button frame=152.0,745.0,65.0,36.0
+qml: a11y-audit: search #4 Qt qt "Native" value="" traits=button frame=226.0,745.0,62.0,36.0
+qml: a11y-audit: search #5 Qt qt "125 fps" value="" traits=staticText frame=296.0,745.0,76.0,36.0
+qml: a11y-audit: search #6 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: search #7 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: search #8 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: search posts []
+qml: a11y-audit: check PASS search: tab selected 
+qml: a11y-audit: check PASS search: Qt content in the tree 5 Qt elements
+qml: a11y-audit: check PASS search: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS search: frames not empty 
+qml: a11y-audit: search off screen 0 
+qml: a11y-audit: check PASS search: title 'Search' in the navigation bar, header header
+qml: a11y-audit: check SKIP search: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS search: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS search: no element for the Qt window itself 
+qml: a11y-audit: check PASS search: Qt's element list is current 
+qml: a11y-audit: check PASS search: Qt page text 
+qml: a11y-audit: check SKIP activate 'Home' tab UIKit's elements need VoiceOver
+2026-10-26 20:20:19.619 NativeShell[18096:3766417] a11y: audit action {"view":{"owner":"UIKit","class":"_UITabButton"},"action":"hit","label":""}
+qml: a11y-audit: action hit ""  {"action":"hit","label":"","view":{"class":"_UITabButton","owner":"UIKit"}}
+qml: a11y-audit: check PASS tab 'Home': a tap there goes to UIKit (hit test; UIKit's elements need VoiceOver) {"class":"_UITabButton","owner":"UIKit"}
+qml: a11y-audit: fallback Home
+qml: a11y-audit: home again elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: home again #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: home again #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: home again #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: home again #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: home again #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: home again #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: home again #6 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: home again #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: home again #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: home again #9 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: home again #10 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: home again #11 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: home again #12 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: home again #13 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: home again #14 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: home again #15 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: home again #16 Qt qt "Blur: Off" value="" traits=button frame=57.0,745.0,87.0,36.0
+qml: a11y-audit: home again #17 Qt qt "Scroll" value="" traits=button frame=152.0,745.0,65.0,36.0
+qml: a11y-audit: home again #18 Qt qt "Native" value="" traits=button frame=226.0,745.0,62.0,36.0
+qml: a11y-audit: home again #19 Qt qt "125 fps" value="" traits=staticText frame=296.0,745.0,76.0,36.0
+qml: a11y-audit: home again #20 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: home again #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: home again #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: home again posts []
+qml: a11y-audit: check PASS home again: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS home again: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS home again: frames not empty 
+qml: a11y-audit: home again off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS home again: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP home again: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS home again: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS home again: no element for the Qt window itself 
+qml: a11y-audit: check PASS home again: Qt's element list is current 
+qml: a11y-audit: check PASS home again: each visible row one element (label, button, frame) 8/8
+qml: a11y-audit: check FAIL home again: rows top to bottom Song 11,Song 12,Song 13,Song 14,Song 15,Song 10,Song 9,Song 8,Song 7,Song 6,Song 5,Song 4,Song 3,Song 2,Song 1
+qml: a11y-audit: check PASS home again: rows in one run (nothing read between them) 
+qml: a11y-audit: check PASS home again: no rows a screen or more away 
+qml: a11y-audit: check PASS home again: only rows of the shown page 
+2026-10-26 20:20:20.930 NativeShell[18096:3766417] a11y: audit action {"handled":true,"label":"Song 5, Artist 5","action":"activate","found":true,"element":{"label":"Song 5, Artist 5","class":"NativeShell.SongElement","frameFromView":true,"hint":"Opens the player","traits":["button"],"y":799.66666666666663,"value":"","owner":"UIKit","h":35,"group":"player","py":817.16666666666663,"px":167,"w":268,"x":33}}
+qml: a11y-audit: action activate "Song 5, Artist 5" player {"action":"activate","element":{"class":"NativeShell.SongElement","frameFromView":true,"group":"player","h":35,"hint":"Opens the player","label":"Song 5, Artist 5","owner":"UIKit","px":167,"py":817.1666666666666,"traits":["button"],"value":"","w":268,"x":33,"y":799.6666666666666},"found":true,"handled":true,"label":"Song 5, Artist 5"}
+qml: a11y-audit: check PASS activate 'Song 5, Artist 5' handled by the element 
+NowPlaying: state opening at +10.0 ms
+NowPlaying: first frame 19.0 ms after show (show at +8.5 ms)
+NowPlaying: state open at +605.2 ms
+2026-10-26 20:20:21.527 NativeShell[18096:3766417] a11y: post screenChanged -> 
+qml: a11y-audit: player elements 13 nav 0 qt 0 player 0 tab 0 qtPlayer 13 card 0 other 0 tab 0 depth 1 player open
+qml: a11y-audit: player #0 Qt qtPlayer "Close" value="" traits=button frame=155.0,59.0,120.0,28.0
+qml: a11y-audit: player #1 Qt qtPlayer "Song 5" value="" traits=staticText frame=32.0,478.0,62.0,24.0
+qml: a11y-audit: player #2 Qt qtPlayer "Artist 5" value="" traits=staticText frame=32.0,502.0,55.0,22.0
+qml: a11y-audit: player #3 Qt qtPlayer "Position" value="4" traits=adjustable frame=32.0,535.0,366.0,28.0
+qml: a11y-audit: player #4 Qt qtPlayer "Previous" value="" traits=button frame=87.0,579.0,56.0,56.0
+qml: a11y-audit: player #5 Qt qtPlayer "Pause" value="" traits=button frame=187.0,579.0,56.0,56.0
+qml: a11y-audit: player #6 Qt qtPlayer "Next" value="" traits=button frame=287.0,579.0,56.0,56.0
+qml: a11y-audit: player #7 Qt qtPlayer "Volume" value="65" traits=adjustable frame=49.0,655.0,318.0,28.0
+qml: a11y-audit: player #8 Qt qtPlayer "Next: Song 6, Artist 6" value="" traits=staticText frame=0.0,695.0,430.0,48.0
+qml: a11y-audit: player #9 Qt qtPlayer "Next: Song 7, Artist 7" value="" traits=staticText frame=0.0,743.0,430.0,48.0
+qml: a11y-audit: player #10 Qt qtPlayer "Next: Song 8, Artist 8" value="" traits=staticText frame=0.0,791.0,430.0,48.0
+qml: a11y-audit: player #11 Qt qtPlayer "Next: Song 9, Artist 9" value="" traits=staticText frame=0.0,839.0,430.0,48.0
+qml: a11y-audit: player #12 Qt qtPlayer "Next: Song 10, Artist 10" value="" traits=staticText frame=0.0,887.0,430.0,48.0
+qml: a11y-audit: player posts [{"element":false,"kind":"screenChanged","label":""}]
+qml: a11y-audit: check PASS player: open open
+qml: a11y-audit: check PASS player: only the card in the tree (main window, bars hidden) 
+qml: a11y-audit: check PASS player: buttons Close, Previous, Pause, Next Close,Previous,Pause,Next
+qml: a11y-audit: check PASS player: sliders Position, Volume Position,Volume
+qml: a11y-audit: check PASS player: title and artist 
+qml: a11y-audit: check PASS player: no glyphs or empty labels 
+qml: a11y-audit: check PASS player: no element for the Qt window itself 
+qml: a11y-audit: check PASS player: screen change on open [{"element":false,"kind":"screenChanged","label":""}]
+qml: a11y-audit: check PASS player: Qt's element list is current 
+2026-10-26 20:20:22.200 NativeShell[18096:3766417] a11y: audit action {"found":true,"label":"Pause","element":{"px":215,"y":579,"w":56,"x":187,"traits":["button"],"py":607,"value":"","owner":"Qt","frameFromView":false,"h":56,"label":"Pause","group":"qtPlayer","class":"QMacAccessibilityElement","hint":""},"handled":true,"action":"activate"}
+qml: a11y-audit: action activate "Pause" qtPlayer {"action":"activate","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qtPlayer","h":56,"hint":"","label":"Pause","owner":"Qt","px":215,"py":607,"traits":["button"],"value":"","w":56,"x":187,"y":579},"found":true,"handled":true,"label":"Pause"}
+qml: a11y-audit: check PASS activate 'Pause' handled by the element 
+qml: a11y-audit: check PASS player: play/pause toggled 
+2026-10-26 20:20:23.502 NativeShell[18096:3766417] a11y: audit action {"handled":true,"action":"activate","found":true,"element":{"px":215,"y":579,"w":56,"x":187,"traits":["button"],"py":607,"value":"","owner":"Qt","frameFromView":false,"h":56,"label":"Play","group":"qtPlayer","class":"QMacAccessibilityElement","hint":""},"label":"Play"}
+qml: a11y-audit: action activate "Play" qtPlayer {"action":"activate","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qtPlayer","h":56,"hint":"","label":"Play","owner":"Qt","px":215,"py":607,"traits":["button"],"value":"","w":56,"x":187,"y":579},"found":true,"handled":true,"label":"Play"}
+2026-10-26 20:20:23.505 NativeShell[18096:3766417] a11y: escape in the player -> handled
+2026-10-26 20:20:23.506 NativeShell[18096:3766417] a11y: audit action {"by":"NativeShell.PlayerCardViewController","handled":true,"element":{"px":315,"y":579,"w":56,"x":287,"traits":["button"],"py":607,"value":"","owner":"Qt","frameFromView":false,"h":56,"label":"Next","group":"qtPlayer","class":"QMacAccessibilityElement","hint":""},"chain":["QMacAccessibilityElement","QUIMetalView","UIView","UIView","NativeShell.PlayerCardViewController"],"found":true,"label":"Next","action":"escape"}
+qml: a11y-audit: action escape "Next" qtPlayer {"action":"escape","by":"NativeShell.PlayerCardViewController","chain":["QMacAccessibilityElement","QUIMetalView","UIView","UIView","NativeShell.PlayerCardViewController"],"element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qtPlayer","h":56,"hint":"","label":"Next","owner":"Qt","px":315,"py":607,"traits":["button"],"value":"","w":56,"x":287,"y":579},"found":true,"handled":true,"label":"Next"}
+qml: a11y-audit: check PASS escape in the player handled NativeShell.PlayerCardViewController
+SystemMedia: session active, other audio playing: false
+NowPlaying: state closing at +2594.8 ms
+NowPlaying: state closed at +3178.3 ms
+2026-10-26 20:20:24.100 NativeShell[18096:3766417] a11y: post screenChanged -> Song 5, Artist 5
+qml: a11y-audit: player closed elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: player closed #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: player closed #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: player closed #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: player closed #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: player closed #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: player closed #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: player closed #6 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: player closed #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: player closed #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: player closed #9 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: player closed #10 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: player closed #11 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: player closed #12 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: player closed #13 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: player closed #14 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: player closed #15 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: player closed #16 Qt qt "Blur: Off" value="" traits=button frame=57.0,745.0,87.0,36.0
+qml: a11y-audit: player closed #17 Qt qt "Scroll" value="" traits=button frame=152.0,745.0,65.0,36.0
+qml: a11y-audit: player closed #18 Qt qt "Native" value="" traits=button frame=226.0,745.0,62.0,36.0
+qml: a11y-audit: player closed #19 Qt qt "125 fps" value="" traits=staticText frame=296.0,745.0,76.0,36.0
+qml: a11y-audit: player closed #20 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: player closed #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: player closed #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: player closed posts [{"element":true,"kind":"screenChanged","label":"Song 5, Artist 5"}]
+qml: a11y-audit: check PASS escape: player closed closed
+qml: a11y-audit: check PASS player closed: screen change to the player bar [{"element":true,"kind":"screenChanged","label":"Song 5, Artist 5"}]
+qml: a11y-audit: check PASS player closed: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS player closed: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS player closed: frames not empty 
+qml: a11y-audit: player closed off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS player closed: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP player closed: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS player closed: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS player closed: no element for the Qt window itself 
+qml: a11y-audit: check PASS player closed: Qt's element list is current 
+2026-10-26 20:20:24.824 NativeShell[18096:3766417] a11y: audit action {"found":true,"action":"activate","label":"Song 5, Artist 5","handled":true,"element":{"label":"Song 5, Artist 5","class":"NativeShell.SongElement","frameFromView":true,"hint":"Opens the player","traits":["button"],"y":799.66666666666663,"value":"","owner":"UIKit","h":35,"group":"player","py":817.16666666666663,"px":167,"w":268,"x":33}}
+qml: a11y-audit: action activate "Song 5, Artist 5" player {"action":"activate","element":{"class":"NativeShell.SongElement","frameFromView":true,"group":"player","h":35,"hint":"Opens the player","label":"Song 5, Artist 5","owner":"UIKit","px":167,"py":817.1666666666666,"traits":["button"],"value":"","w":268,"x":33,"y":799.6666666666666},"found":true,"handled":true,"label":"Song 5, Artist 5"}
+qml: a11y-audit: check PASS activate 'Song 5, Artist 5' handled by the element 
+NowPlaying: state opening at +4.1 ms
+NowPlaying: first frame 13.7 ms after show (show at +2.7 ms)
+NowPlaying: state open at +598.3 ms
+2026-10-26 20:20:25.419 NativeShell[18096:3766417] a11y: post screenChanged -> 
+qml: a11y-audit: check PASS player: open again open
+2026-10-26 20:20:26.099 NativeShell[18096:3766417] a11y: audit action {"found":true,"label":"Close","element":{"label":"Close","class":"QMacAccessibilityElement","frameFromView":false,"hint":"","traits":["button"],"y":59,"value":"","owner":"Qt","h":28,"group":"qtPlayer","py":73,"px":215,"w":120,"x":155},"handled":true,"action":"activate"}
+qml: a11y-audit: action activate "Close" qtPlayer {"action":"activate","element":{"class":"QMacAccessibilityElement","frameFromView":false,"group":"qtPlayer","h":28,"hint":"","label":"Close","owner":"Qt","px":215,"py":73,"traits":["button"],"value":"","w":120,"x":155,"y":59},"found":true,"handled":true,"label":"Close"}
+qml: a11y-audit: check PASS activate 'Close' handled by the element 
+NowPlaying: state closing at +9.8 ms
+NowPlaying: state closed at +596.8 ms
+2026-10-26 20:20:26.693 NativeShell[18096:3766417] a11y: post screenChanged -> Song 5, Artist 5
+qml: a11y-audit: check PASS close button: player closed closed
+qml: a11y-audit: end elements 23 nav 1 qt 19 player 3 tab 0 qtPlayer 0 card 0 other 0 tab 0 depth 1 player closed
+qml: a11y-audit: end #0 UIKit nav "Home" value="" traits=header frame=191.3,70.8,47.3,20.3
+qml: a11y-audit: end #1 Qt qt "Song 11, Artist 11, Album 11" value="" traits=button frame=0.0,881.0,430.0,76.0
+qml: a11y-audit: end #2 Qt qt "Song 12, Artist 12, Album 12" value="" traits=button frame=0.0,957.0,430.0,76.0
+qml: a11y-audit: end #3 Qt qt "Song 13, Artist 13, Album 13" value="" traits=button frame=0.0,1033.0,430.0,76.0
+qml: a11y-audit: end #4 Qt qt "Song 14, Artist 14, Album 14" value="" traits=button frame=0.0,1109.0,430.0,76.0
+qml: a11y-audit: end #5 Qt qt "Song 15, Artist 15, Album 15" value="" traits=button frame=0.0,1185.0,430.0,76.0
+qml: a11y-audit: end #6 Qt qt "Song 10, Artist 10, Album 10" value="" traits=button frame=0.0,805.0,430.0,76.0
+qml: a11y-audit: end #7 Qt qt "Song 9, Artist 9, Album 9" value="" traits=button frame=0.0,729.0,430.0,76.0
+qml: a11y-audit: end #8 Qt qt "Song 8, Artist 8, Album 8" value="" traits=button frame=0.0,653.0,430.0,76.0
+qml: a11y-audit: end #9 Qt qt "Song 7, Artist 7, Album 7" value="" traits=button frame=0.0,577.0,430.0,76.0
+qml: a11y-audit: end #10 Qt qt "Song 6, Artist 6, Album 6" value="" traits=button frame=0.0,501.0,430.0,76.0
+qml: a11y-audit: end #11 Qt qt "Song 5, Artist 5, Album 5" value="" traits=button frame=0.0,425.0,430.0,76.0
+qml: a11y-audit: end #12 Qt qt "Song 4, Artist 4, Album 4" value="" traits=button frame=0.0,349.0,430.0,76.0
+qml: a11y-audit: end #13 Qt qt "Song 3, Artist 3, Album 3" value="" traits=button frame=0.0,273.0,430.0,76.0
+qml: a11y-audit: end #14 Qt qt "Song 2, Artist 2, Album 2" value="" traits=button frame=0.0,197.0,430.0,76.0
+qml: a11y-audit: end #15 Qt qt "Song 1, Artist 1, Album 1" value="" traits=button frame=0.0,121.0,430.0,76.0
+qml: a11y-audit: end #16 Qt qt "Blur: Off" value="" traits=button frame=57.0,745.0,87.0,36.0
+qml: a11y-audit: end #17 Qt qt "Scroll" value="" traits=button frame=152.0,745.0,65.0,36.0
+qml: a11y-audit: end #18 Qt qt "Native" value="" traits=button frame=226.0,745.0,62.0,36.0
+qml: a11y-audit: end #19 Qt qt "125 fps" value="" traits=staticText frame=296.0,745.0,76.0,36.0
+qml: a11y-audit: end #20 UIKit player "Song 5, Artist 5" value="" traits=button frame=33.0,799.7,268.0,35.0
+qml: a11y-audit: end #21 UIKit player "Pause" value="" traits=button frame=313.0,806.3,40.0,21.3
+qml: a11y-audit: end #22 UIKit player "Next" value="" traits=button frame=357.0,806.7,40.0,21.0
+qml: a11y-audit: end posts [{"element":false,"kind":"screenChanged","label":""},{"element":true,"kind":"screenChanged","label":"Song 5, Artist 5"}]
+qml: a11y-audit: check PASS end: Qt content in the tree 19 Qt elements
+qml: a11y-audit: check PASS end: order nav -> Qt -> player bar -> tab bar nav,qt,player
+qml: a11y-audit: check PASS end: frames not empty 
+qml: a11y-audit: end off screen 4 Song 12, Artist 12, Album 12 | Song 13, Artist 13, Album 13 | Song 14, Artist 14, Album 14 | Song 15, Artist 15, Album 15
+qml: a11y-audit: check PASS end: title 'Home' in the navigation bar, header header
+qml: a11y-audit: check SKIP end: no back button UIKit's elements need VoiceOver
+qml: a11y-audit: check PASS end: hidden QML bars not in the tree 
+qml: a11y-audit: check PASS end: no element for the Qt window itself 
+qml: a11y-audit: check PASS end: Qt's element list is current 
+qml: a11y-audit: done 142 checks, 140 passed, 2 failed, 14 skipped (uikitDefaults false voiceOver false)
+qml: a11y-audit: failed: scrolled back: rows top to bottom | home again: rows top to bottom
+Could not create a11y element for QAccessibleInterface(0x12ce4ac20 name="" role=Window childc=57 obj=Main_QMLTYPE_0(0x12ce04a00)"invisible") with window Main_QMLTYPE_0(0x12ce04a00) and platform window QPlatformSurface(0x0)
+invalid accessible interface:  QAccessibleInterface(0x12d133d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d2f4f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0000 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0a80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0780 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff20c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dff3340 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a24c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1ac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a0ac0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1040 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1280 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1400 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1880 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1980 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1540 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1640 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1780 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a18c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1a40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1b80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a1fc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2100 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a22c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2440 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a30c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ee380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1380 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf1480 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2540 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a3140 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a2b00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1a3600 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ee840 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c5ecc00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12ce98800 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12c41db00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d1335c0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d133780 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d133d40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d133f00 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf0d80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12dcf0ec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12d131b40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddea80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddfcc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddfd80 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddfe40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddfec0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddff40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12ce98000 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cddffc0 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cdd7300 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cf0fd40 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cf0f880 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12cf0f980 invalid)
+invalid accessible interface:  QAccessibleInterface(0x12ce98040 invalid)
+The app terminated with the exit code 0.

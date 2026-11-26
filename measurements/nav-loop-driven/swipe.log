@@ -1,0 +1,100 @@
+19:29:08  Acquired tunnel connection to device.
+19:29:08  Enabling developer disk image services.
+19:29:08  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10b9b49e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+SystemMedia: now playing: Song 1 / Artist 1, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+NativeChrome: native-nav=items nav-anim=driven
+frames: other n=49 dur=593.8ms fps=80.8 median=9.05ms p95=18.85ms max=33.73ms slow(>12ms)=21 chrome=native window=main link=8.34ms
+phases: other window=main sync=0.00/0.10/35.59 render=8.33/16.89/21.02 swap=0.05/0.30/1.14 begin=0.02/0.07/0.14 polish=7.80/17.08/18.71 mainLate=0.03/4.53/4.55
+NowPlaying: window created in 41.4 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 10b9b49e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=20.84ms age=583ms
+NowPlaying: warm-up frame 38.3 ms after show
+qml: nav-loop: push 1 depth 1 native 0
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=22.9ms call->moved=40.9ms moved->swapped=13.8ms total=77.5ms
+SystemMedia: now playing: Song 4 / Artist 4, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=61 dur=533.3ms fps=112.5 median=8.33ms p95=13.56ms max=16.67ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.10/13.97 render=8.16/8.89/16.53 swap=0.03/0.11/0.21 begin=0.02/0.05/0.13 polish=6.39/7.82/15.61 mainLate=1.51/3.39/4.30
+qml: nav-loop: swipe 1 depth 2 native 1
+frames: [route] backswipe+settle n=73 dur=607.9ms fps=118.4 median=8.32ms p95=8.67ms max=13.67ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.11/0.21 render=8.09/8.45/9.48 swap=0.04/0.18/0.36 begin=0.02/0.08/0.09 polish=1.04/1.40/1.48 mainLate=-0.90/-0.81/-0.54
+qml: nav-loop: push 2 depth 1 native 0
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.8ms call->moved=25.5ms moved->swapped=13.3ms total=44.6ms
+SystemMedia: now playing: Song 5 / Artist 5, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=63 dur=529.9ms fps=117.0 median=8.34ms p95=9.24ms max=14.83ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.12/0.60 render=8.17/8.40/9.09 swap=0.04/0.07/0.18 begin=0.02/0.04/0.15 polish=0.95/1.34/1.74 mainLate=-0.89/-0.69/0.36
+qml: nav-loop: swipe 2 depth 2 native 1
+frames: [route] backswipe+settle n=71 dur=607.3ms fps=115.3 median=8.33ms p95=11.54ms max=16.84ms slow(>12ms)=3 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.11/0.16 render=8.08/8.74/16.58 swap=0.04/0.22/0.33 begin=0.02/0.08/0.09 polish=1.04/1.53/9.81 mainLate=-0.89/-0.73/-0.46
+qml: nav-loop: push 3 depth 1 native 0
+SystemMedia: now playing: Song 6 / Artist 6, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.4ms call->moved=29.9ms moved->swapped=4.4ms total=39.6ms
+SystemMedia: now playing: Song 6 / Artist 6, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=63 dur=522.9ms fps=118.6 median=8.33ms p95=9.76ms max=16.18ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.10/0.76 render=8.15/8.64/9.57 swap=0.04/0.16/0.36 begin=0.02/0.03/0.34 polish=0.94/1.65/2.51 mainLate=-0.89/-0.66/6.05
+qml: nav-loop: swipe 3 depth 2 native 1
+frames: [route] backswipe+settle n=72 dur=600.4ms fps=118.2 median=8.32ms p95=8.85ms max=14.14ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.12/0.15 render=8.10/8.41/9.59 swap=0.04/0.16/0.37 begin=0.02/0.10/0.12 polish=1.00/1.42/1.52 mainLate=-0.90/-0.74/2.24
+qml: nav-loop: push 4 depth 1 native 0
+SystemMedia: now playing: Song 7 / Artist 7, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.9ms call->moved=28.3ms moved->swapped=6.5ms total=40.8ms
+SystemMedia: now playing: Song 7 / Artist 7, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=63 dur=521.3ms fps=118.9 median=8.33ms p95=8.99ms max=15.60ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.16/0.57 render=0.71/1.10/1.66 swap=0.04/0.42/2.82 begin=0.03/0.05/0.11 polish=0.09/0.16/2.20 mainLate=-0.89/-0.75/0.03
+qml: nav-loop: swipe 4 depth 2 native 1
+frames: [route] backswipe+settle n=71 dur=616.0ms fps=113.6 median=8.35ms p95=13.65ms max=16.33ms slow(>12ms)=5 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.14/0.18 render=8.07/8.47/16.10 swap=0.04/0.23/0.38 begin=0.02/0.09/0.10 polish=1.06/1.61/9.82 mainLate=-0.90/-0.59/5.81
+qml: nav-loop: push 5 depth 1 native 0
+SystemMedia: now playing: Song 8 / Artist 8, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.7ms call->moved=25.4ms moved->swapped=7.2ms total=38.3ms
+SystemMedia: now playing: Song 8 / Artist 8, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=63 dur=519.8ms fps=119.3 median=8.33ms p95=11.28ms max=13.15ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.14/0.78 render=0.68/2.58/4.15 swap=0.05/0.44/0.55 begin=0.03/0.06/0.11 polish=0.09/0.18/0.21 mainLate=-0.86/-0.78/0.40
+qml: nav-loop: swipe 5 depth 2 native 1
+frames: [route] backswipe+settle n=72 dur=599.5ms fps=118.4 median=8.32ms p95=9.02ms max=13.78ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.13/0.17 render=8.09/8.57/9.98 swap=0.04/0.35/0.38 begin=0.02/0.04/0.08 polish=0.99/1.64/2.16 mainLate=-0.91/-0.80/1.77
+qml: nav-loop: push 6 depth 1 native 0
+SystemMedia: now playing: Song 9 / Artist 9, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=2.5ms call->moved=30.6ms moved->swapped=8.4ms total=41.5ms
+SystemMedia: now playing: Song 9 / Artist 9, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=62 dur=517.8ms fps=117.8 median=8.32ms p95=9.30ms max=18.66ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.10/1.05 render=0.67/1.38/2.41 swap=0.11/0.44/1.68 begin=0.03/0.05/0.08 polish=0.07/0.12/3.14 mainLate=-0.90/-0.77/4.13
+qml: nav-loop: swipe 6 depth 2 native 1
+frames: [route] backswipe+settle n=71 dur=590.7ms fps=118.5 median=8.34ms p95=9.00ms max=16.39ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.05/0.07/0.17 render=0.75/1.13/1.48 swap=0.06/0.39/0.56 begin=0.03/0.05/0.07 polish=0.11/0.17/0.20 mainLate=-0.89/-0.77/-0.64
+qml: nav-loop: push 7 depth 1 native 0
+SystemMedia: now playing: Song 10 / Artist 10, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+nav: push request->call=5.4ms call->moved=24.5ms moved->swapped=17.5ms total=47.5ms
+SystemMedia: now playing: Song 10 / Artist 10, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+frames: [route] push n=62 dur=526.8ms fps=115.8 median=8.34ms p95=8.88ms max=17.06ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.11/0.61 render=8.15/8.50/13.74 swap=0.04/0.11/0.34 begin=0.02/0.03/0.33 polish=5.57/7.25/9.28 mainLate=2.83/3.64/4.30
+qml: nav-loop: swipe 7 depth 2 native 1
+frames: [route] backswipe+settle n=71 dur=611.0ms fps=114.6 median=8.32ms p95=11.19ms max=26.45ms slow(>12ms)=3 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.14/0.20 render=8.09/9.27/18.18 swap=0.04/0.24/4.89 begin=0.02/0.09/0.12 polish=1.04/1.56/10.51 mainLate=-0.90/-0.79/0.25
+qml: nav-loop: push 8 depth 1 native 0
+SystemMedia: now playing: Song 11 / Artist 11, duration 30.0 s, elapsed 0.00 s, rate 0, artwork yes
+SystemMedia: session active, other audio playing: false
+SystemMedia: now playing: Song 11 / Artist 11, duration 30.0 s, elapsed 0.00 s, rate 1, artwork yes
+nav: push request->call=6.0ms call->moved=30.6ms moved->swapped=12.5ms total=49.1ms
+frames: [route] push n=62 dur=520.7ms fps=117.1 median=8.32ms p95=8.90ms max=20.59ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.15/0.51 render=0.71/1.27/2.11 swap=0.05/0.30/2.79 begin=0.03/0.04/0.13 polish=0.09/0.13/0.18 mainLate=-0.89/-0.78/4.97
+qml: nav-loop: swipe 8 depth 2 native 1
+frames: [route] backswipe+settle n=71 dur=597.3ms fps=117.2 median=8.32ms p95=8.72ms max=22.62ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] backswipe+settle window=main sync=0.04/0.13/0.27 render=8.09/8.41/14.96 swap=0.04/0.14/0.49 begin=0.02/0.09/0.73 polish=1.04/1.40/6.98 mainLate=-0.89/-0.73/-0.11
+qml: nav-loop: done 8 x swipe depth 1  
+App terminated due to signal 2.

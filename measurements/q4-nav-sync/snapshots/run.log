@@ -1,0 +1,93 @@
+18:19:57  Acquired tunnel connection to device.
+18:19:57  Enabling developer disk image services.
+18:19:58  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10bdd8900 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items
+chrome-trace: started
+NowPlaying: window created in 42.4 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 10bdd8900 preferredFrameRateRange min=80 max=120 preferred=120 paused=1 period=8.34ms age=579ms
+NowPlaying: warm-up frame 41.0 ms after show
+chrome-trace: 1685.4 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 1855.6 ms snap:0-0
+chrome-trace: 2065.7 ms snap:0-30
+chrome-trace: 2174.1 ms snap:0-60
+chrome-trace: 2290.7 ms snap:0-100
+chrome-trace: 2409.8 ms snap:0-150
+chrome-trace: 2493.3 ms snap:0-250
+chrome-trace: 2572.1 ms snap:0-400
+qml: nav-sync: check 1 ok tab 0 depth 2
+chrome-trace: 3031.6 ms back tab0 depth2
+chrome-trace: 3045.9 ms snap:1-0
+chrome-trace: 3165.9 ms snap:1-30
+chrome-trace: 3265.9 ms snap:1-60
+chrome-trace: 3382.6 ms snap:1-100
+chrome-trace: 3507.6 ms snap:1-150
+chrome-trace: 3690.4 ms snap:1-250
+chrome-trace: 3778.8 ms snap:1-400
+qml: nav-sync: check 2 ok tab 0 depth 1
+chrome-trace: 4231.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 3 ok tab 0 depth 2
+chrome-trace: 5431.0 ms tap tab0 depth2
+chrome-trace: 5445.4 ms snap:3-0
+chrome-trace: 5566.5 ms snap:3-30
+chrome-trace: 5674.8 ms snap:3-60
+chrome-trace: 5799.8 ms snap:3-100
+chrome-trace: 5933.2 ms snap:3-150
+chrome-trace: 6085.8 ms snap:3-250
+chrome-trace: 6174.0 ms snap:3-400
+qml: nav-sync: check 4 ok tab 0 depth 1
+chrome-trace: 6631.7 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 5 ok tab 0 depth 2
+chrome-trace: 7830.7 ms swipe tab0 depth2
+qml: nav-sync: check 6 ok tab 0 depth 1
+chrome-trace: 9031.5 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 7 ok tab 0 depth 2
+chrome-trace: 10231.9 ms cancel tab0 depth2
+qml: nav-sync: check 8 ok tab 0 depth 2
+chrome-trace: 11430.7 ms back tab0 depth2
+qml: nav-sync: check 9 ok tab 0 depth 1
+chrome-trace: 12631.0 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 12803.1 ms swipe tab0 depth2
+qml: nav-sync: check 10 ok tab 0 depth 1
+chrome-trace: 13831.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 14062.0 ms tab1 tab0 depth2
+qml: nav-sync: check 11 ok tab 1 depth 1
+chrome-trace: 15030.3 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 12 ok tab 1 depth 2
+chrome-trace: 16230.5 ms tab0 tab1 depth2
+qml: nav-sync: check 13 ok tab 0 depth 2
+chrome-trace: 17430.8 ms back tab0 depth2
+qml: nav-sync: check 14 ok tab 0 depth 1
+chrome-trace: 18630.4 ms tab1 tab0 depth1
+qml: nav-sync: check 15 ok tab 1 depth 2
+chrome-trace: 19831.3 ms tap tab1 depth2
+qml: nav-sync: check 16 ok tab 1 depth 1
+chrome-trace: 21030.8 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 17 ok tab 1 depth 2
+chrome-trace: 22231.8 ms swipe tab1 depth2
+chrome-trace: 22353.4 ms tab2 tab1 depth2
+qml: nav-sync: check 18 ok tab 2 depth 1
+chrome-trace: 23431.3 ms tab1 tab2 depth1
+qml: nav-sync: check 19 ok tab 1 depth 2
+chrome-trace: 24630.6 ms back tab1 depth2
+qml: nav-sync: check 20 ok tab 1 depth 1
+chrome-trace: 25830.8 ms tab0 tab1 depth1
+qml: nav-sync: check 21 ok tab 0 depth 1
+qml: nav-sync: done 1 x 21 steps, 21 checks, 0 mismatches
+chrome-trace: saved nav-sync-*.csv: 1002 Qt frames (995 presented), 19035 native rows, 22 animations, 45 events
+The app terminated with the exit code 0.

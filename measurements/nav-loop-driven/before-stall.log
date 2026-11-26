@@ -1,0 +1,132 @@
+19:00:54  Acquired tunnel connection to device.
+19:00:54  Enabling developer disk image services.
+19:00:54  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10bde08e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=items
+frames: other n=53 dur=607.1ms fps=85.7 median=8.68ms p95=17.18ms max=28.83ms slow(>12ms)=20 chrome=native window=main link=8.34ms
+phases: other window=main sync=0.00/0.10/24.89 render=8.21/16.74/20.80 swap=0.04/0.13/0.14 begin=0.02/0.06/1.37 polish=8.02/16.98/17.45 mainLate=0.04/4.46/4.54
+NowPlaying: window created in 39.4 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 10bde08e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=572ms
+NowPlaying: warm-up frame 45.4 ms after show
+qml: nav-loop: push 1 depth 1 native 0
+qml: TEMP song change: nowPlaying 3 loadTrack 14
+SystemMedia: session active, other audio playing: false
+qml: TEMP playing change 74
+2026-10-26 19:00:57.291 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:00:57.307 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=127.0ms call->moved=41.0ms moved->swapped=9.1ms total=177.1ms
+2026-10-26 19:00:57.342 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:00:57.357 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=64 dur=521.9ms fps=120.7 median=8.34ms p95=8.74ms max=13.33ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.14/18.55 render=0.69/0.81/0.88 swap=0.05/0.11/0.38 begin=0.03/0.07/0.12 polish=0.09/0.19/4.97 mainLate=-0.90/-0.78/1.23
+qml: nav-loop: pop 1 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=24.1ms moved->swapped=14.9ms total=39.0ms
+frames: [route] pop n=62 dur=530.8ms fps=114.9 median=8.37ms p95=13.49ms max=15.30ms slow(>12ms)=5 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.14/0.26 render=7.87/12.56/14.73 swap=0.13/1.05/3.14 begin=0.02/0.10/0.13 polish=1.36/8.21/13.95 mainLate=-0.76/4.68/5.38
+qml: nav-loop: push 2 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 4 loadTrack 68
+2026-10-26 19:00:59.785 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:00:59.793 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=76.1ms call->moved=14.3ms moved->swapped=14.3ms total=104.7ms
+2026-10-26 19:00:59.838 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:00:59.850 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=63 dur=531.9ms fps=116.6 median=8.36ms p95=12.22ms max=18.95ms slow(>12ms)=4 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.28/0.40 render=7.98/11.19/18.19 swap=0.07/0.68/1.34 begin=0.02/0.18/0.64 polish=7.95/9.44/18.16 mainLate=0.66/2.27/4.10
+qml: nav-loop: pop 2 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=23.6ms moved->swapped=14.3ms total=37.9ms
+frames: [route] pop n=63 dur=523.7ms fps=118.4 median=8.34ms p95=8.83ms max=13.69ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.15/0.57 render=8.14/8.47/9.57 swap=0.05/0.19/1.04 begin=0.02/0.07/0.11 polish=0.98/1.49/3.87 mainLate=-0.83/-0.77/0.34
+qml: nav-loop: push 3 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 2 loadTrack 60
+2026-10-26 19:01:02.174 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:02.182 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=66.3ms call->moved=17.1ms moved->swapped=9.1ms total=92.5ms
+2026-10-26 19:01:02.225 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:02.234 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=64 dur=525.0ms fps=120.0 median=8.33ms p95=8.84ms max=10.60ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.05/0.08/0.19 render=0.59/0.80/2.00 swap=0.07/0.46/0.57 begin=0.04/0.07/0.09 polish=0.11/0.18/1.91 mainLate=-0.82/-0.71/-0.67
+qml: nav-loop: pop 3 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=25.2ms moved->swapped=9.7ms total=34.9ms
+frames: [route] pop n=64 dur=524.6ms fps=120.1 median=8.33ms p95=8.66ms max=9.32ms slow(>12ms)=0 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.08/0.38 render=0.68/0.84/0.93 swap=0.06/0.17/0.46 begin=0.03/0.05/0.07 polish=0.09/0.14/0.15 mainLate=-0.83/-0.77/0.55
+qml: nav-loop: push 4 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 3 loadTrack 47
+2026-10-26 19:01:04.564 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:04.570 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=55.4ms call->moved=20.0ms moved->swapped=14.2ms total=89.5ms
+2026-10-26 19:01:04.615 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:04.626 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=62 dur=527.9ms fps=115.5 median=8.34ms p95=10.74ms max=16.35ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.14/0.46 render=8.10/8.42/13.93 swap=0.05/0.09/0.19 begin=0.03/0.06/0.14 polish=7.99/8.31/9.35 mainLate=0.47/0.79/4.87
+qml: nav-loop: pop 4 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=26.8ms moved->swapped=14.6ms total=41.4ms
+frames: [route] pop n=62 dur=528.6ms fps=115.4 median=8.32ms p95=11.45ms max=16.12ms slow(>12ms)=3 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.03/0.18/0.25 render=8.07/8.26/14.12 swap=0.05/0.23/0.34 begin=0.03/0.05/0.12 polish=7.98/8.26/9.94 mainLate=0.50/0.98/1.67
+qml: nav-loop: push 5 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 5 loadTrack 50
+2026-10-26 19:01:06.975 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:06.983 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=60.0ms call->moved=18.1ms moved->swapped=26.0ms total=104.1ms
+2026-10-26 19:01:07.031 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:07.040 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=60 dur=529.4ms fps=111.4 median=8.34ms p95=12.99ms max=25.76ms slow(>12ms)=5 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.21/0.28 render=8.14/12.00/17.50 swap=0.05/0.13/0.45 begin=0.03/0.05/0.19 polish=8.03/11.66/13.01 mainLate=0.45/4.89/5.40
+qml: nav-loop: pop 5 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=22.4ms moved->swapped=14.5ms total=36.9ms
+frames: [route] pop n=63 dur=530.5ms fps=116.9 median=8.33ms p95=9.51ms max=16.63ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.19/1.42 render=8.10/8.61/14.42 swap=0.06/0.19/0.38 begin=0.03/0.05/0.14 polish=7.98/8.53/9.76 mainLate=0.47/1.49/2.99
+qml: nav-loop: push 6 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 4 loadTrack 46
+2026-10-26 19:01:09.364 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:09.372 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=55.2ms call->moved=20.6ms moved->swapped=17.6ms total=93.5ms
+2026-10-26 19:01:09.415 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:09.424 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=53 dur=528.0ms fps=98.5 median=8.37ms p95=16.71ms max=17.35ms slow(>12ms)=12 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.04/0.15/0.22 render=8.12/16.31/16.45 swap=0.06/0.38/0.49 begin=0.02/0.04/0.06 polish=8.02/16.50/16.53 mainLate=0.44/4.06/5.64
+qml: nav-loop: pop 6 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=27.1ms moved->swapped=14.6ms total=41.7ms
+frames: [route] pop n=63 dur=528.1ms fps=117.4 median=8.33ms p95=8.92ms max=14.25ms slow(>12ms)=1 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.19/0.24 render=7.99/8.11/9.58 swap=0.04/0.34/0.51 begin=0.02/0.11/0.14 polish=1.25/1.59/1.64 mainLate=-0.87/-0.74/0.38
+qml: nav-loop: push 7 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 4 loadTrack 58
+2026-10-26 19:01:11.774 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:11.781 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=66.5ms call->moved=10.8ms moved->swapped=14.2ms total=91.4ms
+2026-10-26 19:01:11.836 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:11.836 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=61 dur=533.3ms fps=112.5 median=8.34ms p95=12.57ms max=16.73ms slow(>12ms)=7 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.13/0.26 render=8.15/12.20/14.29 swap=0.04/0.12/0.18 begin=0.02/0.04/0.15 polish=8.03/9.35/13.00 mainLate=0.46/1.44/5.50
+qml: nav-loop: pop 7 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=28.1ms moved->swapped=14.5ms total=42.6ms
+frames: [route] pop n=62 dur=528.5ms fps=115.4 median=8.35ms p95=11.91ms max=16.34ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.05/0.20/0.27 render=7.97/8.39/14.15 swap=0.05/0.37/0.42 begin=0.02/0.13/0.14 polish=7.99/8.33/12.07 mainLate=0.75/1.31/6.37
+qml: nav-loop: push 8 depth 1 native 0
+SystemMedia: session active, other audio playing: false
+qml: TEMP song change: nowPlaying 4 loadTrack 61
+2026-10-26 19:01:14.185 NativeShell[17909:3710052] TEMP nav-probe before: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=1 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+2026-10-26 19:01:14.192 NativeShell[17909:3710052] TEMP nav-probe after: window=1 animEnabled=1 disableActions=0 inherited=0.000 hidden=0 frame={{0, 59}, {430, 54}} items=2 anims=0 views=0:_UIBarBackgrounda1.0 0:NavigationBarContentViewa1.0 1:NavigationBarTransitionContainera1.0 2:HostedViewContainera1.0 3:HostedViewWrappera1.0 2:UIViewa1.0 2:NavigationBarPlatterContainer_v2a1.0 3:PlatterContainerHostingView<NavigationBarPlatterContent>a1.0 3:_UIPointerInteractionAssistantEffectContainerViewa1.0 0:_UIPointerInteractionAssistantEffectContainerViewa1.0
+nav: push request->call=70.1ms call->moved=10.1ms moved->swapped=21.4ms total=101.7ms
+2026-10-26 19:01:14.236 NativeShell[17909:3710052] TEMP nav-probe before +50ms: anims=0
+2026-10-26 19:01:14.245 NativeShell[17909:3710052] TEMP nav-probe after +50ms: anims=0
+frames: [route] push n=63 dur=532.5ms fps=116.4 median=8.34ms p95=8.59ms max=21.11ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] push window=main sync=0.03/0.12/0.24 render=8.15/8.43/14.38 swap=0.05/0.08/0.17 begin=0.03/0.04/0.21 polish=8.03/8.32/9.37 mainLate=0.42/0.69/5.81
+qml: nav-loop: pop 8 depth 2 native 1
+nav: pop request->call=0.0ms call->moved=28.2ms moved->swapped=14.5ms total=42.7ms
+frames: [route] pop n=62 dur=528.7ms fps=115.4 median=8.34ms p95=11.20ms max=16.54ms slow(>12ms)=2 chrome=native window=main link=8.34ms
+phases: [route] pop window=main sync=0.04/0.14/0.29 render=7.97/8.11/14.36 swap=0.06/0.38/0.76 begin=0.02/0.14/0.16 polish=7.97/8.30/9.86 mainLate=0.71/1.08/2.30
+qml: nav-loop: done 8 x back depth 1  
+App terminated due to signal 2.

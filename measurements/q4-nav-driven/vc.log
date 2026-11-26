@@ -1,0 +1,72 @@
+19:33:17  Acquired tunnel connection to device.
+19:33:17  Enabling developer disk image services.
+19:33:17  Acquired usage assertion.
+Launched application with com.example.nativeshell bundle identifier.
+Waiting for the application to terminate…
+SystemMedia: category AVAudioSessionCategoryPlayback, mode AVAudioSessionModeDefault, options 0
+FrameLog: thermal=nominal lowPower=0
+FrameLog: maximumFramesPerSecond=120 CADisableMinimumFrameDurationOnPhone=1
+FrameLog: 1 display link(s) added since start (first frame of window=main)
+FrameLog: display link 10a1b49e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=0.00ms age=-1ms
+NativeChrome: native-nav=vc nav-anim=uikit
+chrome-trace: started
+NowPlaying: window created in 42.7 ms
+FrameLog: 1 display link(s) added since start (first frame of window=nowplaying)
+FrameLog: display link 10a1b49e0 preferredFrameRateRange min=80 max=120 preferred=120 paused=0 period=8.34ms age=659ms
+NowPlaying: warm-up frame 37.0 ms after show
+chrome-trace: 1654.7 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 1 ok tab 0 depth 2
+chrome-trace: 2891.3 ms back tab0 depth2
+qml: nav-sync: check 2 ok tab 0 depth 1
+chrome-trace: 4090.0 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 3 ok tab 0 depth 2
+chrome-trace: 5292.3 ms tap tab0 depth2
+qml: nav-sync: check 4 ok tab 0 depth 1
+chrome-trace: 6651.2 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 5 ok tab 0 depth 2
+chrome-trace: 7766.4 ms swipe tab0 depth2
+qml: nav-sync: check 6 ok tab 0 depth 1
+chrome-trace: 8890.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 7 ok tab 0 depth 2
+chrome-trace: 10091.6 ms cancel tab0 depth2
+qml: nav-sync: check 8 ok tab 0 depth 2
+chrome-trace: 11289.9 ms back tab0 depth2
+qml: nav-sync: check 9 ok tab 0 depth 1
+chrome-trace: 12490.3 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 12609.6 ms swipe tab0 depth2
+qml: nav-sync: check 10 ok tab 0 depth 1
+chrome-trace: 13718.5 ms push tab0 depth1
+SystemMedia: session active, other audio playing: false
+chrome-trace: 13924.9 ms tab1 tab0 depth2
+qml: nav-sync: check 11 ok tab 1 depth 1
+chrome-trace: 14890.5 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 12 ok tab 1 depth 2
+chrome-trace: 16091.1 ms tab0 tab1 depth2
+qml: nav-sync: check 13 ok tab 0 depth 2
+chrome-trace: 17290.9 ms back tab0 depth2
+qml: nav-sync: check 14 ok tab 0 depth 1
+chrome-trace: 18644.4 ms tab1 tab0 depth1
+qml: nav-sync: check 15 ok tab 1 depth 2
+chrome-trace: 19691.4 ms tap tab1 depth2
+qml: nav-sync: check 16 ok tab 1 depth 1
+chrome-trace: 20890.3 ms push tab1 depth1
+SystemMedia: session active, other audio playing: false
+qml: nav-sync: check 17 ok tab 1 depth 2
+chrome-trace: 22089.8 ms swipe tab1 depth2
+chrome-trace: 22213.9 ms tab2 tab1 depth2
+qml: nav-sync: check 18 ok tab 2 depth 1
+chrome-trace: 23291.2 ms tab1 tab2 depth1
+qml: nav-sync: check 19 ok tab 1 depth 2
+chrome-trace: 24490.4 ms back tab1 depth2
+qml: nav-sync: check 20 ok tab 1 depth 1
+chrome-trace: 25781.8 ms tab0 tab1 depth1
+qml: nav-sync: check 21 ok tab 0 depth 1
+qml: nav-sync: done 1 x 21 steps, 21 checks, 0 mismatches
+chrome-trace: saved nav-sync-*.csv: 894 Qt frames (888 presented), 22366 native rows, 54 animations, 24 events
+The app terminated with the exit code 0.

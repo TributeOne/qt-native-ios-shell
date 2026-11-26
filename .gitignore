@@ -1,0 +1,19 @@
+# Build directories
+build*/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Qt Creator
+*.user
+*.user.*
+CMakeLists.txt.user*
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+DerivedData/
